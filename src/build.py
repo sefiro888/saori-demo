@@ -18,7 +18,7 @@ DIAG = wa("Hola, quiero pedir mi diagnóstico facial")
 def ticker_items():
     items = ["✦ Pide tu diagnóstico facial sin ningún compromiso", "★ 5,0 en Google · 75 opiniones",
              "✦ Edición limitada: Protocolo Dermapen Total Face &amp; Lips", "✦ Depilación IPL desde 10 €",
-             "✦ C/ Diego de Almagro 15, local · Huelva", "✦ HIFU 12D · Diatermia · Radiofrecuencia fraccionada", "☎ 654 76 73 32"]
+             "✦ C/ Diego de Almagro 15, local · Huelva", "✦ HIFU · Diatermia · Radiofrecuencia fraccionada", "☎ 654 76 73 32"]
     return "".join(f"<span>{i}</span>" for i in items * 2)
 
 def header(prefix="", dark=False):
@@ -212,10 +212,16 @@ def service_page(sv):
         calc = '''<div class="calc"><div class="zones" id="zones"></div>
         <div class="calc-side"><div class="total"><span>Total por sesión</span><b id="total">0 €</b><small id="count">0 zonas</small></div>
         <a class="btn btn-gold" id="wa-dep" href="https://wa.me/34654767332" target="_blank" rel="noopener">Pedir cita con mis zonas</a></div></div>'''
+    packs = ""
+    pk = sv.get("packs")
+    if pk:
+        cards = "".join(f'<a class="pack reveal" href="{wa("Hola, me interesa "+pk["title"]+" "+pk["accent"]+": "+n+". ¿Me podéis dar información y cita?")}" target="_blank" rel="noopener"><small>{E(l)}</small><h3>{E(n)}</h3><p>{E(d)}</p><b>{E(pr)}</b></a>' for l, n, d, pr in pk["items"])
+        packs = f'''<section class="sec" id="packs"><div class="wrap"><div class="head reveal"><p class="eyebrow">{E(pk["eyebrow"])}</p><h2>{E(pk["title"])} <span class="script">{E(pk["accent"])}</span></h2><p class="lead2">{E(pk["text"])}</p></div>{(chr(60)+"div class=\"packs-split\"><img class=\"packs-img reveal\" src=\"assets/"+pk["image"]+"\" alt=\"Mini packs "+E(pk["accent"])+" · Estética Saori\" loading=\"lazy\"><div class=\"packs packs-col\">"+cards+"</div></div>") if pk.get("image") else "<div class=\"packs\">"+cards+"</div>"}</div></section>'''
     body = f'''<section class="sec alt" id="especial"><div class="wrap two">
       <div class="reveal"><p class="eyebrow">Lo que debes saber</p><h2>{E(sv["body_title"])}</h2><p class="lead2">{E(sv["body_text"])}</p>{points}</div>
       <div class="reveal photo-card"><img src="assets/{sv["img"]}" alt="{E(sv["name"])}"><span class="photo-tag">{E(sv["name"])}</span></div>
     </div>{('<div class="wrap">'+calc+'</div>') if calc else ''}</section>'''
+    body += packs
     return f'''{head(f"{sv['name']} en Huelva · Estética Avanzada Saori", sv["tagline"], slug=s + '.html')}
 <body class="page-service">
 {header(dark=True)}

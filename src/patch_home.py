@@ -20,7 +20,7 @@ if 'class="nets"' not in h:
         </div>
         <div class="ig-bio"><b>Estética Avanzada Saori | Huelva</b><p>Estética avanzada en Huelva<br>Especialistas en diagnóstico facial 🥰<br>Tratamientos faciales personalizados<br>📍 C. Diego de Almagro, local 15, Huelva</p></div>
         <div class="ig-btns"><a class="b-blue" href="https://www.instagram.com/esteticasaori/" target="_blank" rel="noopener">Seguir</a><a class="b-grey" href="https://wa.me/34654767332" target="_blank" rel="noopener">Mensaje</a></div>
-        <div class="ig-hl"><div><img src="assets/lotus-saori.png" alt=""><span>Saori</span></div><div><img src="assets/kinesio.jpg" alt=""><span>Kinesiolifting</span></div><div><img src="assets/ipl.jpg" alt=""><span>Faciales</span></div><div><img src="assets/hifu.jpg" alt=""><span>Hifu 12D</span></div></div>
+        <div class="ig-hl"><div><img src="assets/lotus-saori.png" alt=""><span>Saori</span></div><div><img src="assets/kinesio.jpg" alt=""><span>Kinesiolifting</span></div><div><img src="assets/ipl.jpg" alt=""><span>Faciales</span></div><div><img src="assets/hifu.jpg" alt=""><span>HIFU</span></div></div>
         <div class="ig-tabs"><i class="on"></i><i></i><i></i></div>
         <div class="ig-grid"><img src="assets/abdomen-despues.jpg" alt=""><img src="assets/dermapen.jpg" alt=""><img src="assets/rostro-despues.jpg" alt=""><img src="assets/limpieza-zensy.jpg" alt=""><img src="assets/poros-despues.jpg" alt=""><img src="assets/depilacion.jpg" alt=""></div>
       </article>

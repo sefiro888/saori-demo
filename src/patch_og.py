@@ -4,7 +4,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 BASE = "https://sefiro888.github.io/saori-demo/"
 IMG = BASE + "assets/og-saori.jpg"
 HOME_T = "Centro de Estética Avanzada Saori · Huelva"
-HOME_D = "Diagnóstico facial personalizado y tratamientos faciales y corporales con la última tecnología: HIFU 12D, dermapen, radiofrecuencia, depilación IPL y más. ★ 5,0 en Google. Pide tu cita."
+HOME_D = "Diagnóstico facial personalizado y tratamientos faciales y corporales con la última tecnología: HIFU, dermapen, radiofrecuencia, depilación IPL y más. ★ 5,0 en Google. Pide tu cita."
 
 # imagen: línea más corta
 m = os.path.join(ROOT, "src", "make_og.py")

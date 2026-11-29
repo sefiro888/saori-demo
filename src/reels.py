@@ -8,7 +8,7 @@ TT = "https://www.tiktok.com/@esteticarocioguti/video/{}"
 REELS = {
  "ig-diamante": dict(net="ig", id="Dc0zbEcuKp3", views="22,6 mil", title="Punta de diamante: el paso 1 tras el verano",
     desc="Exfoliación mecánica suave para retirar células muertas, afinar la textura y liberar el poro antes de cualquier otro tratamiento."),
- "tt-hifu": dict(net="tt", id="7506831992978165014", views="5,5 mil", title="HIFU 12D: reafirma sin cirugía",
+ "tt-hifu": dict(net="tt", id="7506831992978165014", views="5,5 mil", title="HIFU: reafirma sin cirugía",
     desc="Cómo funciona esta tecnología avanzada que trabaja en capas profundas de la piel."),
  "tt-acne": dict(net="tt", id="7601842837633748246", views="6,8 mil", title="Adiós a las cicatrices de acné",
     desc="Transforma tu piel y recupera tu confianza con radiofrecuencia fraccionada."),
@@ -36,13 +36,13 @@ HOME = ["ig-diamante", "tt-acne", "ig-rf", "tt-manchas", "ig-diapasones", "tt-hi
 
 # Reels que acompañan a cada página de tratamiento
 BY_SERVICE = {
- "hifu-12d": ["tt-hifu", "tt-antesdespues"],
+ "hifu": ["tt-hifu", "tt-antesdespues"],
  "radiofrecuencia-fraccionada": ["tt-acne", "ig-rf"],
  "kinesiolifting-facial": ["tt-kinesio", "ig-diapasones"],
  "punta-de-diamante": ["ig-diamante"],
  "dermapen": ["ig-coctel"],
  "limpieza-saori": ["tt-limpieza", "ig-hidrafacial"],
- "ipl-diatermia": ["tt-manchas"],
+ "ipl": ["tt-manchas"],
 }
 
 def url(r):

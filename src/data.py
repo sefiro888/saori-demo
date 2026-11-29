@@ -5,12 +5,12 @@ WA = "https://wa.me/34654767332?text="
 
 SERVICES = [
  dict(
-  slug="hifu-12d", name="HIFU 12D", accent="Facial y corporal", cat="Facial y corporal", img="hifu.jpg",
+  slug="hifu", name="HIFU", accent="Facial y corporal", cat="Facial y corporal", img="hifu.jpg",
   eyebrow="Elixir de firmeza",
   tagline="Efecto lifting sin cirugía ni incisiones. Ultrasonido focalizado de alta intensidad que tensa la piel desde las capas profundas.",
   chips=["Sin cirugía", "Sin incisiones", "Lifting progresivo"],
   intro=[
-   "El HIFU 12D es una tecnología avanzada de ultrasonido focalizado de alta intensidad utilizada en estética avanzada para el rejuvenecimiento y el tensado de la piel, sin cirugía ni incisiones.",
+   "El HIFU es una tecnología avanzada de ultrasonido focalizado de alta intensidad utilizada en estética avanzada para el rejuvenecimiento y el tensado de la piel, sin cirugía ni incisiones.",
    "La energía se concentra en capas profundas de la piel y del tejido de soporte, donde estimula la producción de colágeno y elastina. El resultado es un efecto lifting que se va notando de forma progresiva: piel más firme, definida y luminosa."],
   facts=[("Zonas", "Rostro, cuello y cuerpo"), ("Tecnología", "Ultrasonido focalizado"), ("Cirugía", "No necesaria"), ("Resultado", "Progresivo y natural")],
   benefits=[
@@ -21,7 +21,7 @@ SERVICES = [
    ("Colágeno profundo", "Estimula colágeno y elastina, no solo en superficie."),
    ("Textura y elasticidad", "Piel más firme, luminosa y con mejor textura.")],
   body_title="HIFU corporal: flacidez localizada",
-  body_text="Además del rostro, el HIFU 12D es perfecto para tratar la flacidez localizada en el cuerpo.",
+  body_text="Además del rostro, el HIFU es perfecto para tratar la flacidez localizada en el cuerpo.",
   body_points=["Reafirma la piel en zonas con descolgamiento", "Mejora el aspecto de la piel tras una pérdida de peso", "Ayuda a redefinir contornos corporales", "Estimula colágeno profundo, no solo superficial"],
   steps=[
    ("Diagnóstico", "Valoramos tu piel, tus zonas y el nivel de flacidez para diseñar el protocolo."),
@@ -33,10 +33,16 @@ SERVICES = [
   after=["Hidrata la piel y usa protección solar", "Sigue las pautas que te indiquemos", "Los resultados mejoran de forma progresiva con las semanas"],
   caution="Como en todo tratamiento con tecnología, se valoran en el diagnóstico las contraindicaciones individuales (embarazo, implantes, afecciones cutáneas activas u otras circunstancias). Te lo explicamos con calma antes de empezar.",
   faqs=[
-   ("¿Necesito cirugía o tiempo de recuperación?", "No. El HIFU 12D es un tratamiento sin cirugía ni incisiones, pensado para que puedas retomar tu rutina."),
+   ("¿Necesito cirugía o tiempo de recuperación?", "No. El HIFU es un tratamiento sin cirugía ni incisiones, pensado para que puedas retomar tu rutina."),
    ("¿Se puede aplicar en el cuerpo?", "Sí. Es ideal para flacidez localizada y para mejorar el aspecto de la piel tras una pérdida de peso."),
    ("¿Cuándo se notan los resultados?", "El efecto lifting es progresivo: el colágeno se va regenerando con las semanas. En el diagnóstico te orientamos según tu caso."),
    ("¿Qué necesito para empezar?", "Pedir tu diagnóstico facial sin compromiso. Valoramos tu piel y te proponemos el protocolo más adecuado.")],
+  packs=dict(image="hifu-mini-packs.webp", eyebrow="Sesiones por zonas", title="Mini packs", accent="HIFU",
+   text="Si prefieres empezar por una zona concreta, tenemos mini packs de HIFU. Los precios son orientativos: en tu diagnóstico ajustamos el protocolo a tu caso.",
+   items=[("Pack 1", "Tercio superior", "Frente y ojos", "Desde 120 €"),
+          ("Pack 2", "Tercio inferior", "Mejillas, surco nasogeniano y mentón", "Desde 130 €"),
+          ("Pack 3", "Mentón", "Zona mentoniana", "Desde 45 €"),
+          ("Pack 4", "Cuello", "Reafirmación del cuello", "Desde 55 €")]),
   related=["diatermia", "radiofrecuencia-fraccionada", "biopen-ems"]),
 
  dict(
@@ -72,7 +78,7 @@ SERVICES = [
    ("¿Se puede combinar con otros tratamientos?", "Sí, de hecho potencia los resultados de otros tratamientos como IPL, dermapen o HIFU."),
    ("¿Sirve para el lipedema?", "Actúa como tratamiento complementario, aportando bienestar y alivio. No sustituye el seguimiento médico."),
    ("¿Cuántas sesiones necesito?", "Depende de tu piel y de tu objetivo. Lo definimos juntas en tu diagnóstico.")],
-  related=["hifu-12d", "ipl-diatermia", "radiofrecuencia-fraccionada"]),
+  related=["hifu", "ipl", "radiofrecuencia-fraccionada"]),
 
  dict(
   slug="kinesiolifting-facial", name="Kinesiolifting facial", accent="lifting manual", cat="Facial", img="kinesio.jpg",
@@ -107,42 +113,42 @@ SERVICES = [
    ("¿Es solo para mujeres?", "Para nada. Es apto para cualquier persona que quiera definir su rostro y relajarse."),
    ("¿Se puede combinar con otros tratamientos?", "Sí, encaja muy bien como complemento de HIFU, dermapen o limpiezas."),
    ("¿Cuándo se nota?", "Muchas personas aprecian la relajación y una mejor expresión desde la primera sesión; el lifting se consolida con la constancia.")],
-  related=["ipl-diatermia", "hifu-12d", "limpieza-saori"]),
+  related=["ipl", "hifu", "limpieza-saori"]),
 
  dict(
-  slug="ipl-diatermia", name="IPL + Diatermia", accent="rejuvenecimiento integral", cat="Facial", img="ipl.jpg",
-  eyebrow="Rejuvenecimiento integral",
-  tagline="Luz pulsada intensa y diatermia combinadas: actúan en superficie y en profundidad para una piel más uniforme, firme y luminosa.",
-  chips=["Superficie y profundidad", "Efecto buena cara", "Piel uniforme"],
+  slug="ipl", name="IPL", accent="luz pulsada facial", cat="Facial", img="ipl.jpg",
+  eyebrow="Luz pulsada facial",
+  tagline="Luz pulsada intensa para una piel más uniforme, luminosa y con ese efecto buena cara.",
+  chips=["Luz pulsada", "Efecto buena cara", "Piel uniforme"],
   intro=[
-   "IPL facial + diatermia es un tratamiento de rejuvenecimiento integral que actúa en superficie y en profundidad.",
-   "La IPL mejora manchas, rojeces, acné, poro y tono apagado, aportando una piel más uniforme y luminosa, mientras que la diatermia estimula el colágeno desde el interior, mejora la circulación y reafirma los tejidos."],
-  facts=[("Zona", "Rostro"), ("Tecnología", "IPL + calor profundo"), ("Acción", "Superficie y profundidad"), ("Efecto", "Buena cara progresivo")],
+   "La IPL facial es un tratamiento de luz pulsada intensa que actúa sobre la superficie de la piel.",
+   "La IPL mejora manchas, rojeces, acné, poro y tono apagado, aportando una piel más uniforme y luminosa."],
+  facts=[("Zona", "Rostro"), ("Tecnología", "Luz pulsada intensa"), ("Acción", "Superficie de la piel"), ("Efecto", "Buena cara progresivo")],
   benefits=[
    ("Manchas y tono", "Ayuda a uniformar manchas y tono apagado."),
    ("Rojeces", "Mejora la apariencia de las rojeces."),
    ("Acné y poro", "Mejora acné y poro dilatado."),
-   ("Colágeno desde dentro", "La diatermia estimula el colágeno profundo."),
-   ("Reafirma", "Mejora la circulación y reafirma los tejidos."),
+   ("Piel luminosa", "Devuelve luz a una piel apagada o cansada."),
+   ("Mejor textura", "Una piel más homogénea y cuidada."),
    ("Piel jugosa", "Una piel más firme, jugosa y homogénea.")],
-  body_title="Dos tecnologías, un resultado",
-  body_text="Combinar IPL y diatermia permite trabajar la piel por capas en una misma sesión, con un efecto buena cara progresivo.",
-  body_points=["La IPL trabaja la superficie: manchas, rojeces, tono", "La diatermia trabaja la profundidad: colágeno y firmeza", "Una piel visiblemente rejuvenecida", "Resultados que se acumulan sesión a sesión"],
+  body_title="Luz para una piel uniforme",
+  body_text="La IPL trabaja la piel con luz pulsada para uniformar el tono y aportar luminosidad, con un efecto buena cara progresivo.",
+  body_points=["Trabaja manchas, rojeces y tono", "Mejora el aspecto del poro y del acné", "Una piel visiblemente más luminosa", "Resultados que se acumulan sesión a sesión"],
   steps=[
    ("Diagnóstico", "Valoramos tipo de piel, manchas y sensibilidad antes de empezar."),
    ("Preparación", "Limpieza y protección ocular; ajustamos parámetros a tu piel."),
-   ("IPL + diatermia", "Aplicamos luz pulsada y calor profundo de forma secuencial."),
+   ("Aplicación IPL", "Aplicamos la luz pulsada de forma ordenada por todo el rostro."),
    ("Cuidado final", "Calmamos, hidratamos y protegemos la piel.")],
-  ideal=["Manchas y tono desigual", "Rojeces y poros visibles", "Piel apagada o cansada", "Falta de firmeza incipiente", "Quienes buscan un efecto buena cara"],
+  ideal=["Manchas y tono desigual", "Rojeces y poros visibles", "Piel apagada o cansada", "Piel con aspecto cansado", "Quienes buscan un efecto buena cara"],
   before=["Evita sol intenso y bronceado reciente", "Informa de medicación fotosensibilizante", "Acude sin maquillaje"],
   after=["Protección solar alta de forma constante", "Hidratación y calmantes", "Evita calor intenso y exfoliantes unos días"],
   caution="La IPL requiere valorar tu fototipo, tu exposición solar reciente y tu medicación. Lo revisamos siempre en el diagnóstico.",
   faqs=[
    ("¿La IPL sirve para las manchas?", "Ayuda a mejorar manchas, rojeces, acné, poro y tono apagado, aportando una piel más uniforme."),
-   ("¿Por qué combinarla con diatermia?", "Porque trabaja en profundidad: estimula colágeno, mejora circulación y reafirma."),
+   ("¿Qué puedo esperar?", "Una piel más uniforme y luminosa, de forma progresiva sesión a sesión."),
    ("¿Debo evitar el sol?", "Sí, la protección solar es clave antes y después. Te daremos pautas concretas."),
    ("¿Cuántas sesiones hacen falta?", "Se define en el diagnóstico según tu piel y tu objetivo.")],
-  related=["dermapen", "diatermia", "limpieza-saori"]),
+  related=["dermapen", "limpieza-saori", "electroporacion"]),
 
  dict(
   slug="dermapen", name="Dermapen", accent="microneedling", cat="Facial", img="dermapen.jpg",
@@ -177,7 +183,7 @@ SERVICES = [
    ("¿Se puede aplicar en labios?", "Sí, existe un protocolo específico: Dermapen Total Face & Lips."),
    ("¿Cuándo veo resultados?", "La piel se va renovando de forma progresiva; el efecto se consolida con la constancia."),
    ("¿Cuántas sesiones necesito?", "Depende de tu objetivo; lo definimos en tu diagnóstico facial.")],
-  related=["ipl-diatermia", "radiofrecuencia-fraccionada", "electroporacion"]),
+  related=["ipl", "radiofrecuencia-fraccionada", "electroporacion"]),
 
  dict(
   slug="radiofrecuencia-fraccionada", name="Radiofrecuencia fraccionada", accent="marcas y cicatrices", cat="Facial", img="radiofrecuencia.jpg",
@@ -212,7 +218,7 @@ SERVICES = [
    ("¿Reduce los poros?", "Ayuda a reducir el poro y a suavizar irregularidades."),
    ("¿Es doloroso?", "Se percibe calor y leve molestia, que adaptamos a tu sensibilidad."),
    ("¿Se combina con otros tratamientos?", "Sí. Lo ajustamos en tu diagnóstico para sacar el máximo partido.")],
-  related=["dermapen", "electroporacion", "hifu-12d"]),
+  related=["dermapen", "electroporacion", "hifu"]),
 
  dict(
   slug="electroporacion", name="Electroporación", accent="sin agujas", cat="Facial", img="electroporacion.jpg",
@@ -282,7 +288,7 @@ SERVICES = [
    ("¿Y el Biopen?", "Un dispositivo que estimula regeneración y colágeno, mejorando la textura de la piel."),
    ("¿Se nota el efecto lifting?", "Aporta un efecto lifting progresivo; la constancia consolida los resultados."),
    ("¿Cuántas sesiones?", "Lo definimos contigo en el diagnóstico.")],
-  related=["hifu-12d", "kinesiolifting-facial", "radiofrecuencia-fraccionada"]),
+  related=["hifu", "kinesiolifting-facial", "radiofrecuencia-fraccionada"]),
 
  dict(
   slug="limpieza-saori", name="Limpieza Saori", accent="el despertar de la piel", cat="Limpieza", img="limpieza-saori.jpg",
@@ -422,15 +428,18 @@ SERVICES = [
    ("¿Cuántas sesiones necesito?", "Los resultados llegan tras varias sesiones y dependen de cada persona."),
    ("¿Duele?", "Se percibe un calor o un leve pinchazo, que suele ser muy tolerable."),
    ("¿Qué precios tienen las zonas?", "Desde 10 € (mejillas, perianal) hasta 49 € (pecho, espalda, piernas completas). Calcúlalo arriba.")],
-  related=["ipl-diatermia", "limpieza-saori", "diatermia"],
+  packs=dict(eyebrow="Ahorra con el pack", title="Pack", accent="piernas, ingles y axilas",
+   text="Si quieres depilar varias zonas a la vez, el pack te sale más a cuenta que por separado.",
+   items=[("Pack", "Piernas completas + ingles completas + axilas", "Las tres zonas en la misma sesión", "Desde 75 €")]),
+  related=["ipl", "limpieza-saori", "diatermia"],
   calculator=True),
 ]
 
 BY_SLUG = {s["slug"]: s for s in SERVICES}
 
 MENU_GROUPS = [
- ("Facial y rejuvenecimiento", ["kinesiolifting-facial", "ipl-diatermia", "dermapen", "radiofrecuencia-fraccionada", "electroporacion", "biopen-ems"]),
- ("Facial y corporal", ["hifu-12d", "diatermia"]),
+ ("Facial y rejuvenecimiento", ["kinesiolifting-facial", "ipl", "dermapen", "radiofrecuencia-fraccionada", "electroporacion", "biopen-ems"]),
+ ("Facial y corporal", ["hifu", "diatermia"]),
  ("Limpiezas", ["limpieza-saori", "limpieza-zensy", "punta-de-diamante"]),
  ("Depilación", ["depilacion-ipl"]),
 ]

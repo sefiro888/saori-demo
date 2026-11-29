@@ -3,9 +3,9 @@
 Se aplican sobre data.py (hechos y datos técnicos no se tocan)."""
 
 V = {
- "hifu-12d": dict(
+ "hifu": dict(
   tagline="Un lifting sin cirugía ni incisiones, pensado para que te mires al espejo y te guste lo que ves. Ultrasonido que tensa tu piel desde las capas más profundas.",
-  intro=["El HIFU 12D es nuestro Elixir de Firmeza: ultrasonido focalizado de alta intensidad que trabaja donde ningún cosmético llega, sin cirugía y sin incisiones.",
+  intro=["El HIFU es nuestro Elixir de Firmeza: ultrasonido focalizado de alta intensidad que trabaja donde ningún cosmético llega, sin cirugía y sin incisiones.",
          "La energía se concentra en las capas profundas y despierta la producción de colágeno y elastina. Tu piel se va tensando poco a poco, y el cambio se nota de forma natural: más firmeza, más definición y más luz."],
   body_text="El HIFU no es solo cosa de la cara. En Saori también lo usamos para mimar el cuerpo cuando la piel pide un empujón de firmeza.",
   steps=[("Te escuchamos", "Empezamos con tu diagnóstico: miramos tu piel, tus zonas y qué es lo que quieres mejorar."),
@@ -30,14 +30,14 @@ V = {
          ("Preparamos tu piel", "Preparamos la piel y el ambiente para que te dejes llevar."),
          ("Manos que modelan", "Maniobras de lifting y modelado sobre fascia y músculos, con ritmo pausado."),
          ("Cuidamos el final", "Cerramos con técnicas de calma y unas recomendaciones para ti.")]),
- "ipl-diatermia": dict(
-  tagline="Dos tecnologías que se dan la mano: luz para la superficie y calor para la profundidad. Una piel más uniforme, firme y con ese efecto buena cara.",
-  intro=["IPL facial + diatermia es nuestro tratamiento de rejuvenecimiento integral: actúa en la superficie y en lo más profundo de tu piel.",
-         "La IPL ayuda con manchas, rojeces, acné, poro y tono apagado para una piel más uniforme y luminosa, mientras la diatermia estimula el colágeno desde dentro, activa la circulación y reafirma los tejidos."],
-  body_text="Cuando sumamos IPL y diatermia trabajamos tu piel por capas, en una misma sesión, para un efecto buena cara que va a más.",
+ "ipl": dict(
+  tagline="Luz pulsada para una piel más uniforme, luminosa y con ese efecto buena cara.",
+  intro=["La IPL facial es nuestro tratamiento de luz pulsada: actúa sobre la superficie de tu piel para devolverle uniformidad y luz.",
+         "La IPL ayuda con manchas, rojeces, acné, poro y tono apagado para una piel más uniforme y luminosa."],
+  body_text="Con la IPL trabajamos tu piel con luz pulsada para uniformar el tono y aportar luminosidad, con un efecto buena cara que va a más.",
   steps=[("Te escuchamos", "Miramos tu tipo de piel, tus manchas y tu sensibilidad antes de decidir nada."),
          ("Preparamos tu piel", "Limpieza, protección ocular y ajuste de parámetros pensados para tu piel."),
-         ("Luz y calor", "Aplicamos la luz pulsada y el calor profundo de forma ordenada."),
+         ("Luz pulsada", "Aplicamos la IPL de forma ordenada por todo tu rostro."),
          ("Cuidamos el final", "Calmamos, hidratamos y protegemos tu piel antes de que te vayas.")]),
  "dermapen": dict(
   tagline="Despierta la capacidad de tu piel para regenerarse. Más colágeno, mejor textura y unos activos que se absorben como nunca.",
