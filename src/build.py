@@ -6,6 +6,13 @@ import voice
 voice.apply(SERVICES)
 import reels as R
 
+# ===== INTERRUPTOR DE GOOGLE =====
+# False = la web NO sale en Google (noindex + robots.txt bloqueando).
+# True  = la web se abre a Google (sin noindex, robots.txt permite y sitemap.xml).
+INDEXAR = False
+SITE = "https://centrodeesteticaavanzadasaori.com/"
+ROBOTS_META = "" if INDEXAR else '<meta name="robots" content="noindex, nofollow">' + chr(10)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 E = html.escape
 
@@ -106,8 +113,7 @@ def head(title, desc, prefix="", slug=""):
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex, nofollow">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+{ROBOTS_META}<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="icon" href="{prefix}assets/lotus-saori.png">
@@ -315,10 +321,26 @@ def build():
         with open(os.path.join(ROOT, sv["slug"] + ".html"), "w", encoding="utf-8") as f:
             f.write(bust(service_page(sv)))
     # home
-    tpl = open(os.path.join(ROOT, "src", "home.tpl.html"), encoding="utf-8").read()
+    tpl = open(os.path.join(ROOT, "src", "home.tpl.html"), encoding="utf-8").read().replace('<meta name="robots" content="noindex, nofollow">' + chr(10), ROBOTS_META)
     tpl = tpl.replace('<link rel="stylesheet" href="styles.css">', '<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="extra.css"><link rel="stylesheet" href="premium.css"><link rel="stylesheet" href="viewer.css"><link rel="stylesheet" href="reelstyle.css">').replace("{{REELS}}", reels_home()).replace("{{HISTORIA}}", reel_card("ig-historia")).replace("{{HEADER}}", header(dark=True)).replace("{{FOOTER}}", footer() + '\n<script src="splash.js"></script>')
     with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
         f.write(bust(tpl))
+    robots = os.path.join(ROOT, "robots.txt")
+    sm = os.path.join(ROOT, "sitemap.xml")
+    NL = chr(10)
+    if INDEXAR:
+        txt = "User-agent: *" + NL + "Allow: /" + NL + "Sitemap: " + SITE + "sitemap.xml" + NL
+        urls = [SITE] + [SITE + sv["slug"] + ".html" for sv in SERVICES]
+        xml = ('<?xml version="1.0" encoding="UTF-8"?>' + NL + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + NL
+               + "".join("<url><loc>" + u + "</loc></url>" + NL for u in urls) + "</urlset>" + NL)
+        with open(sm, "w", encoding="utf-8", newline=NL) as f:
+            f.write(xml)
+    else:
+        txt = "User-agent: *" + NL + "Disallow: /" + NL
+        if os.path.exists(sm):
+            os.remove(sm)
+    with open(robots, "w", encoding="utf-8", newline=NL) as f:
+        f.write(txt)
     print("ok", len(SERVICES) + 1, "páginas")
 
 if __name__ == "__main__":
