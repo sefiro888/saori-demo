@@ -106,26 +106,27 @@ def head(title, desc, prefix="", slug=""):
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="icon" href="{prefix}assets/lotus-saori.png">
 <meta name="theme-color" content="#1b0b22">
-<link rel="canonical" href="https://sefiro888.github.io/saori-demo/{slug}">
+<link rel="canonical" href="https://centrodeesteticaavanzadasaori.com/{slug}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Estética Avanzada Saori · Huelva">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
-<meta property="og:url" content="https://sefiro888.github.io/saori-demo/{slug}">
-<meta property="og:image" content="https://sefiro888.github.io/saori-demo/assets/og-saori.jpg">
+<meta property="og:url" content="https://centrodeesteticaavanzadasaori.com/{slug}">
+<meta property="og:image" content="https://centrodeesteticaavanzadasaori.com/assets/og-saori.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Logo de Estética Avanzada Saori, Huelva">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{E(title)}">
 <meta name="twitter:description" content="{E(desc)}">
-<meta name="twitter:image" content="https://sefiro888.github.io/saori-demo/assets/og-saori.jpg">
+<meta name="twitter:image" content="https://centrodeesteticaavanzadasaori.com/assets/og-saori.jpg">
 <link rel="apple-touch-icon" href="{prefix}assets/lotus-saori.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
