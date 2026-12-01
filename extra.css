@@ -131,3 +131,4 @@ html.has-splash .home:not(.entered) .hero-text>*{opacity:0;transform:translateY(
 .hifu-res .flip:focus-visible .face{outline:3px solid #d6457f}
 .hifu-res figcaption{margin-top:14px;font-size:.95rem}
 @media(prefers-reduced-motion:reduce){.hifu-res .flip-in{transition:none}}
+.hifu-res.tall{grid-template-columns:repeat(auto-fit,minmax(240px,300px));justify-content:center}
