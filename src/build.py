@@ -5,6 +5,7 @@ from data import SERVICES, BY_SLUG, MENU_GROUPS, WA
 import voice
 voice.apply(SERVICES)
 import reels as R
+from results import results_section
 
 # ===== INTERRUPTOR DE GOOGLE =====
 # False = la web NO sale en Google (noindex + robots.txt bloqueando).
@@ -229,6 +230,7 @@ def service_page(sv):
       <div class="reveal photo-card"><img src="assets/{sv["img"]}" alt="{E(sv["name"])}"><span class="photo-tag">{E(sv["name"])}</span></div>
     </div>{('<div class="wrap">'+calc+'</div>') if calc else ''}</section>'''
     body += packs
+    body += results_section(sv["slug"])
     return f'''{head(f"{sv['name']} en Huelva · Estética Avanzada Saori", sv["tagline"], slug=s + '.html')}
 <body class="page-service">
 {header(dark=True)}

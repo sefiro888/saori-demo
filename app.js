@@ -132,7 +132,10 @@
       ['poros', 'Textura de la piel: poros más refinados y piel más lisa.'],
       ['abdomen4', 'HIFU abdominal: piel más tensa y contorno más marcado.'],
       ['perfil', 'HIFU en el perfil: línea de la mandíbula más definida.'],
-      ['cuello2', 'HIFU en papada y cuello: efecto lifting y piel más firme.']
+      ['cuello2', 'HIFU en papada y cuello: efecto lifting y piel más firme.'],
+      ['acne1', 'Acné en mentón: menos marcas y rojeces.'],
+      ['acne2', 'Acné en mejilla: piel más calmada y uniforme.'],
+      ['acne3', 'Acné en pómulo: textura más lisa y tono homogéneo.']
     ];
     let cur = 0, anim = 0, touched = false;
     const lbl1 = $('#lbl1'), lbl2 = $('#lbl2'), count = $('#baCount');
@@ -226,3 +229,8 @@
     })();
   }
 })();
+
+/* tarjetas de antes y después que se giran */
+document.querySelectorAll('.hifu-res .flip').forEach(b => b.addEventListener('click', () => {
+  b.setAttribute('aria-pressed', b.classList.toggle('on'));
+}));
