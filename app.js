@@ -129,7 +129,10 @@
       ['abdomen3', 'Abdomen: mejora visible de la laxitud y la textura.'],
       ['rostro', 'Rostro: piel más luminosa, uniforme y revitalizada.'],
       ['cuello', 'Cuello y perfil: efecto lifting y firmeza.'],
-      ['poros', 'Textura de la piel: poros más refinados y piel más lisa.']
+      ['poros', 'Textura de la piel: poros más refinados y piel más lisa.'],
+      ['abdomen4', 'HIFU abdominal: piel más tensa y contorno más marcado.'],
+      ['perfil', 'HIFU en el perfil: línea de la mandíbula más definida.'],
+      ['cuello2', 'HIFU en papada y cuello: efecto lifting y piel más firme.']
     ];
     let cur = 0, anim = 0, touched = false;
     const lbl1 = $('#lbl1'), lbl2 = $('#lbl2'), count = $('#baCount');
