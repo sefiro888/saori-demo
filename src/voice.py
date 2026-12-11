@@ -32,8 +32,8 @@ V = {
          ("Cuidamos el final", "Cerramos con técnicas de calma y unas recomendaciones para ti.")]),
  "ipl": dict(
   tagline="Luz pulsada para una piel más uniforme, luminosa y con ese efecto buena cara.",
-  intro=["La IPL facial es nuestro tratamiento de luz pulsada: actúa sobre la superficie de tu piel para devolverle uniformidad y luz.",
-         "La IPL ayuda con manchas, rojeces, acné, poro y tono apagado para una piel más uniforme y luminosa."],
+  intro=["La IPL facial es nuestro tratamiento de luz pulsada: devuelve a tu piel uniformidad, luz y firmeza sin dañar su capa externa.",
+         "Atenúa manchas y rojeces, estimula el colágeno, afina el poro y ayuda con el acné, para una piel más uniforme, firme y luminosa: ese efecto buena cara desde las primeras sesiones."],
   body_text="Con la IPL trabajamos tu piel con luz pulsada para uniformar el tono y aportar luminosidad, con un efecto buena cara que va a más.",
   steps=[("Te escuchamos", "Miramos tu tipo de piel, tus manchas y tu sensibilidad antes de decidir nada."),
          ("Preparamos tu piel", "Limpieza, protección ocular y ajuste de parámetros pensados para tu piel."),
@@ -49,9 +49,10 @@ V = {
          ("Microneedling", "Realizamos el pase con el dermapen junto con los activos elegidos."),
          ("Cuidamos el final", "Calmamos y protegemos tu piel y te damos pautas para los días siguientes.")]),
  "radiofrecuencia-fraccionada": dict(
-  tagline="Para esas marcas de acné que te acompañan desde hace tiempo. Radiofrecuencia que regenera tu piel desde el interior.",
+  tagline="Firmeza, arrugas, marcas y cicatrices: radiofrecuencia que regenera tu piel desde el interior, en el rostro y también en el cuerpo.",
   intro=["La radiofrecuencia fraccionada es un tratamiento avanzado que actúa en profundidad estimulando colágeno y elastina.",
-         "Es especialmente eficaz con las marcas y cicatrices de acné, porque regenera la piel desde dentro: mejora la textura, reduce el poro, suaviza irregularidades y deja una piel más firme, uniforme y renovada."],
+         "Es especialmente eficaz con las marcas y cicatrices de acné, y también devuelve firmeza y suaviza arrugas, porque regenera la piel desde dentro: mejora la textura, reduce el poro, suaviza irregularidades y deja una piel más firme, uniforme y renovada.",
+         "En el cuerpo trabaja la flacidez, las estrías y la celulitis, adaptándose a lo que necesita cada zona."],
   body_text="Si el acné se fue pero dejó marcas o textura irregular, la radiofrecuencia fraccionada actúa justo donde el cosmético no llega.",
   steps=[("Te escuchamos", "Miramos el tipo de cicatriz, tu piel y tu sensibilidad."),
          ("Preparamos tu piel", "Limpiamos y ajustamos los parámetros a tu caso."),

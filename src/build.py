@@ -225,6 +225,13 @@ def service_page(sv):
     if pk:
         cards = "".join(f'<a class="pack reveal" href="{wa("Hola, me interesa "+pk["title"]+" "+pk["accent"]+": "+n+". ¿Me podéis dar información y cita?")}" target="_blank" rel="noopener"><small>{E(l)}</small><h3>{E(n)}</h3><p>{E(d)}</p><b>{E(pr)}</b></a>' for l, n, d, pr in pk["items"])
         packs = f'''<section class="sec" id="packs"><div class="wrap"><div class="head reveal"><p class="eyebrow">{E(pk["eyebrow"])}</p><h2>{E(pk["title"])} <span class="script">{E(pk["accent"])}</span></h2><p class="lead2">{E(pk["text"])}</p></div>{(chr(60)+"div class=\"packs-split\"><img class=\"packs-img reveal\" src=\"assets/"+pk["image"]+"\" alt=\"Mini packs "+E(pk["accent"])+" · Estética Saori\" loading=\"lazy\"><div class=\"packs packs-col\">"+cards+"</div></div>") if pk.get("image") else "<div class=\"packs\">"+cards+"</div>"}</div></section>'''
+    focus = ""
+    if sv.get("focus"):
+        fc = "".join(f'<div class="ben reveal"><span class="ben-n">{i+1:02d}</span><h3>{E(t)}</h3><p>{E(d)}</p></div>' for i, (t, d) in enumerate(sv["focus"]))
+        focus = f'''<section class="sec" id="cuerpo"><div class="wrap">
+  <div class="head reveal"><p class="eyebrow">{E(sv.get("focus_eyebrow", "También en el cuerpo"))}</p><h2>{E(sv.get("focus_title", "Opciones por enfoque"))} <span class="script">{E(sv.get("focus_accent", "según lo que necesites"))}</span></h2>{('<p class="lead2">'+E(sv["focus_text"])+'</p>') if sv.get("focus_text") else ''}</div>
+  <div class="bens">{fc}</div>
+</div></section>'''
     body = f'''<section class="sec alt" id="especial"><div class="wrap two">
       <div class="reveal"><p class="eyebrow">Lo que debes saber</p><h2>{E(sv["body_title"])}</h2><p class="lead2">{E(sv["body_text"])}</p>{points}</div>
       <div class="reveal photo-card"><img src="assets/{sv["img"]}" alt="{E(sv["name"])}"><span class="photo-tag">{E(sv["name"])}</span></div>
@@ -255,7 +262,7 @@ def service_page(sv):
 </section>
 <div class="factbar"><div class="wrap facts">{facts}</div></div>
 <nav class="subnav" id="subnav" aria-label="En esta página"><div class="wrap">
-  <a href="#que-es">Qué es</a><a href="#beneficios">Beneficios</a><a href="#especial">Detalle</a><a href="#proceso">Proceso</a><a href="#ideal">Ideal para</a><a href="#cuidados">Cuidados</a>{('<a href="#reels">Vídeos</a>' if R.BY_SERVICE.get(s) else '')}<a href="#faq">Preguntas</a>
+  <a href="#que-es">Qué es</a><a href="#beneficios">Beneficios</a>{('<a href="#cuerpo">'+E(sv.get("focus_nav", "Cuerpo"))+'</a>' if sv.get("focus") else '')}<a href="#especial">Detalle</a><a href="#proceso">Proceso</a><a href="#ideal">Ideal para</a><a href="#cuidados">Cuidados</a>{('<a href="#reels">Vídeos</a>' if R.BY_SERVICE.get(s) else '')}<a href="#faq">Preguntas</a>
 </div></nav>
 
 <section class="sec" id="que-es"><div class="wrap two">
@@ -268,6 +275,8 @@ def service_page(sv):
   <div class="head reveal"><p class="eyebrow">Por qué elegirlo</p><h2>Beneficios <span class="script">visibles</span></h2></div>
   <div class="bens">{bens}</div>
 </div></section>
+
+{focus}
 
 {body}
 
