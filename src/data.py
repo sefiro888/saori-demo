@@ -322,9 +322,24 @@ SERVICES = [
    ("Manchas", "Ayuda a uniformar manchas."),
    ("Absorción de activos", "Potencia la absorción de principios activos."),
    ("Piel luminosa", "Una piel más firme, uniforme y luminosa.")],
-  body_title="Edición limitada: Protocolo Dermapen Total Face & Lips",
-  body_text="Esta temporada diseñamos un protocolo exclusivo para elevar tu cuidado facial, que cuida el rostro completo y también los labios. Consúltanos disponibilidad y condiciones.",
-  body_points=["Protocolo para rostro completo", "Cuidado específico de labios", "Edición limitada, plazas reducidas", "Se adapta a tu diagnóstico facial"],
+  body_title="Activos a medida de tu piel",
+  body_text="En cada sesión elegimos los activos que mejor van con tu piel y con lo que quieres mejorar.",
+  body_points=["Exosomas, salmón o ácido hialurónico", "Multivitaminas, colágeno o biotina", "Ácido tranexámico para las manchas", "Se adapta a tu diagnóstico facial"],
+  packs=dict(eyebrow="Precios", title="Dermapen", accent="con tu activo",
+   text="Precio por sesión según el activo. En tu diagnóstico te recomendamos el que necesita tu piel.",
+   items=[("Activo", "Exosomas", "Regeneración avanzada", "70 €"),
+          ("Activo", "Salmón", "Reparación y luminosidad", "80 €"),
+          ("Activo", "Ácido hialurónico", "Hidratación profunda", "80 €"),
+          ("Activo", "Multivitaminas", "Vitalidad y luz", "65 €"),
+          ("Activo", "Colágeno", "Firmeza", "70 €"),
+          ("Activo", "Efecto botox", "Líneas de expresión", "80 €"),
+          ("Activo", "Lifting", "Efecto tensor", "80 €"),
+          ("Activo", "Biotina", "Nutrición de la piel", "65 €"),
+          ("Activo", "Adipo Plus", "Grasa localizada", "70 €"),
+          ("Activo", "Cafeína", "Drenante", "70 €"),
+          ("Activo", "DMAE", "Tensor y reafirmante", "70 €"),
+          ("Activo", "Ácido tranexámico", "Manchas", "70 €"),
+          ("Activo", "Peeling", "Renovación de la piel", "70 €")]),
   steps=[
    ("Diagnóstico", "Valoramos tu piel y definimos profundidad y activos adecuados."),
    ("Preparación", "Limpieza e higiene de la zona con material de un solo uso."),
@@ -336,10 +351,9 @@ SERVICES = [
   caution="No se realiza sobre piel con infecciones o lesiones activas, ni en determinadas circunstancias (por ejemplo, embarazo). Lo valoramos en el diagnóstico.",
   faqs=[
    ("¿Duele el dermapen?", "Se aplica con cuidado y se adapta a tu sensibilidad. Se percibe una sensación de pinchazos suaves y vibración."),
-   ("¿Se puede aplicar en labios?", "Sí, existe un protocolo específico: Dermapen Total Face & Lips."),
    ("¿Cuándo veo resultados?", "La piel se va renovando de forma progresiva; el efecto se consolida con la constancia."),
    ("¿Cuántas sesiones necesito?", "Depende de tu objetivo; lo definimos en tu diagnóstico facial.")],
-  videos=[("dermapen-labios", "Dermapen en rostro y labios", "Microagujas que estimulan la piel y ayudan a que los activos penetren mejor."),
+  videos=[("dermapen-labios", "Así es una sesión de dermapen", "Microagujas que estimulan la piel y ayudan a que los activos penetren mejor."),
           ("dermapen-dispositivo", "Material de un solo uso en cada sesión", "Preparamos el dermapen delante de ti con un cartucho nuevo, siempre con guantes y la máxima higiene.")],
   related=["ipl", "radiofrecuencia-fraccionada", "electroporacion"]),
 
@@ -427,14 +441,14 @@ SERVICES = [
   related=["dermapen", "limpieza-saori", "radiofrecuencia-fraccionada"]),
 
  dict(
-  slug="biopen-ems", name="Biopen + EMS", accent="reafirmante", cat="Facial", img="biopen.jpg",
+  slug="biopen-ems", name="Biopen + EMS", accent="reafirmante", cat="Facial y corporal", img="biopen.jpg",
   eyebrow="Firmeza y definición",
   tagline="Tratamiento combinado que actúa a dos niveles: regeneración y colágeno con Biopen, y activación muscular con EMS para redefinir el óvalo.",
   chips=["Doble acción", "Efecto lifting", "Óvalo definido"],
   intro=[
    "Biopen + EMS reafirmante es un tratamiento combinado que actúa a dos niveles para mejorar la firmeza y el tono de la piel.",
    "El Biopen estimula la regeneración y la producción de colágeno, mejorando la textura y calidad cutánea, mientras que la EMS activa la musculatura facial, ayudando a reafirmar, redefinir el óvalo y aportar efecto lifting."],
-  facts=[("Zona", "Rostro"), ("Niveles", "Piel + músculo"), ("Efecto", "Lifting y tono"), ("Resultado", "Piel firme y tersa")],
+  facts=[("Zona", "Rostro y cuerpo"), ("Precio", "80 € la sesión"), ("Niveles", "Piel + músculo"), ("Resultado", "Piel firme y tersa")],
   benefits=[
    ("Regeneración", "Biopen estimula la regeneración cutánea."),
    ("Colágeno", "Mejora la producción de colágeno."),
@@ -442,13 +456,19 @@ SERVICES = [
    ("Óvalo redefinido", "Ayuda a redefinir el contorno."),
    ("Efecto lifting", "Aporta un efecto lifting visible."),
    ("Piel tersa", "Una piel más firme, tersa y tonificada.")],
+  focus_nav="Cuerpo", focus_eyebrow="Biopen + EMS corporal", focus_title="También en el cuerpo", focus_accent="mismo tratamiento",
+  focus_text="Es el mismo tratamiento que hacemos en la cara, con Biopen y EMS, aplicado en el cuerpo. Cuesta igual: 80 € la sesión.",
+  focus=[
+   ("Piel más firme", "El Biopen estimula el colágeno y mejora la calidad de la piel del cuerpo."),
+   ("Músculo activado", "La EMS trabaja la musculatura de la zona para tonificar y reafirmar."),
+   ("Mejor textura", "Una piel más tersa, uniforme y tonificada.")],
   body_title="Piel y músculo, trabajando a la vez",
   body_text="La combinación permite actuar sobre la calidad de la piel y sobre la sujeción muscular en la misma sesión.",
   body_points=["Mejora textura y calidad cutánea", "Reafirma y tonifica", "Efecto lifting progresivo", "Compatible con otros protocolos"],
   steps=[
    ("Diagnóstico", "Evaluamos firmeza, tono muscular y calidad de piel."),
    ("Biopen", "Trabajamos la regeneración y el colágeno."),
-   ("EMS", "Activamos la musculatura facial para reafirmar."),
+   ("EMS", "Activamos la musculatura de la cara o del cuerpo para reafirmar."),
    ("Cuidado final", "Calmamos y protegemos la piel.")],
   ideal=["Falta de firmeza o tono", "Óvalo poco definido", "Piel con textura irregular", "Quienes buscan efecto lifting", "Mantener resultados de otros tratamientos"],
   before=["Informa de dispositivos médicos o medicación", "Evita sol intenso previo"],
@@ -458,6 +478,8 @@ SERVICES = [
    ("¿Qué es la EMS?", "Estimulación muscular que activa la musculatura facial para reafirmar y definir."),
    ("¿Y el Biopen?", "Un dispositivo que estimula regeneración y colágeno, mejorando la textura de la piel."),
    ("¿Se nota el efecto lifting?", "Aporta un efecto lifting progresivo; la constancia consolida los resultados."),
+   ("¿Se puede hacer en el cuerpo?", "Sí. Es el mismo tratamiento, con Biopen y EMS, aplicado en el cuerpo. Cuesta 80 € la sesión, igual que en la cara."),
+   ("¿Cuánto cuesta?", "80 € la sesión, tanto en la cara como en el cuerpo."),
    ("¿Cuántas sesiones?", "Lo definimos contigo en el diagnóstico.")],
   related=["hifu", "kinesiolifting-facial", "radiofrecuencia-fraccionada"]),
 
@@ -643,8 +665,8 @@ SERVICES = [
 BY_SLUG = {s["slug"]: s for s in SERVICES}
 
 MENU_GROUPS = [
- ("Facial y rejuvenecimiento", ["tratamientos-faciales", "kinesiolifting-facial", "masaje-bruxismo", "plasma-pen", "ipl", "dermapen", "radiofrecuencia-fraccionada", "biopen-ems"]),
- ("Facial y corporal", ["hifu", "diatermia", "electroporacion"]),
+ ("Facial y rejuvenecimiento", ["tratamientos-faciales", "kinesiolifting-facial", "masaje-bruxismo", "plasma-pen", "ipl", "dermapen", "radiofrecuencia-fraccionada"]),
+ ("Facial y corporal", ["hifu", "diatermia", "electroporacion", "biopen-ems"]),
  ("Limpiezas", ["limpieza-saori", "limpieza-zensy", "punta-de-diamante"]),
  ("Depilación", ["depilacion-ipl"]),
 ]
