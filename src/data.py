@@ -36,7 +36,7 @@ SERVICES = [
    ("¿Necesito cirugía o tiempo de recuperación?", "No. El HIFU es un tratamiento sin cirugía ni incisiones, pensado para que puedas retomar tu rutina."),
    ("¿Se puede aplicar en el cuerpo?", "Sí. Es ideal para flacidez localizada y para mejorar el aspecto de la piel tras una pérdida de peso."),
    ("¿Cuándo se notan los resultados?", "El efecto lifting es progresivo: el colágeno se va regenerando con las semanas. En el diagnóstico te orientamos según tu caso."),
-   ("¿Qué necesito para empezar?", "Pedir tu diagnóstico facial sin compromiso. Valoramos tu piel y te proponemos el protocolo más adecuado.")],
+   ("¿Qué necesito para empezar?", "Hacerte antes un diagnóstico (20 €). Analizamos tu piel y te proponemos el protocolo más adecuado.")],
   packs=dict(image="hifu-mini-packs.webp", eyebrow="Sesiones por zonas", title="Mini packs", accent="HIFU",
    text="Si prefieres empezar por una zona concreta, tenemos mini packs de HIFU. Los precios son orientativos: en tu diagnóstico ajustamos el protocolo a tu caso.",
    items=[("Pack 1", "Tercio superior", "Frente y ojos", "Desde 120 €"),
@@ -96,12 +96,6 @@ SERVICES = [
    ("Armonía del contorno", "Devuelve armonía al contorno facial."),
    ("Sin productos químicos", "Un tratamiento puramente manual."),
    ("Relajación profunda", "Libera tensión acumulada en rostro y cuello.")],
-  focus_nav="Bruxismo", focus_eyebrow="También hacemos", focus_title="Masaje intrabucal", focus_accent="para el bruxismo",
-  focus_text="Si aprietas o rechinas los dientes, o notas la mandíbula cargada, trabajamos también desde dentro de la boca para liberar esa tensión.",
-  focus=[
-   ("Mandíbula relajada", "Masaje intrabucal sobre los músculos que se cargan al apretar, para soltar la tensión acumulada en la mandíbula."),
-   ("Alivio del bruxismo", "Pensado para quien aprieta o rechina los dientes, de día o mientras duerme, y nota la zona tensa o cansada."),
-   ("Rostro más descansado", "Al liberar la mandíbula, el rostro se relaja y la expresión se suaviza. Se puede combinar con el kinesiolifting.")],
   body_title="Neuroestética: cuidar la piel y la mente",
   body_text="La neuroestética une el cuidado de la piel con el bienestar del sistema nervioso: relajarte es parte del resultado.",
   body_points=["Trabajo sobre fascia y tejido conectivo", "Atención a músculos y estructuras profundas", "Ritmo pausado y sensación de calma", "Resultados que se aprecian en la expresión"],
@@ -116,11 +110,46 @@ SERVICES = [
   caution="Informa de cualquier lesión, afección cutánea activa o tratamiento reciente. Adaptamos las maniobras a cada persona.",
   faqs=[
    ("¿Se usa aparatología?", "No. Es un método completamente manual, sin aparatos ni productos químicos."),
-   ("¿Hacéis masaje para el bruxismo?", "Sí. Hacemos masajes intrabucales para liberar la tensión de la mandíbula, ideales si aprietas o rechinas los dientes."),
+   ("¿Hacéis masaje para el bruxismo?", "Sí, como sesión propia: el masaje para el bruxismo dura unos 40 minutos y cuesta 50 €. Incluye liberaciones de pecho y cuello, masaje facial e intrabucal."),
    ("¿Es solo para mujeres?", "Para nada. Es apto para cualquier persona que quiera definir su rostro y relajarse."),
    ("¿Se puede combinar con otros tratamientos?", "Sí, encaja muy bien como complemento de HIFU, dermapen o limpiezas."),
    ("¿Cuándo se nota?", "Muchas personas aprecian la relajación y una mejor expresión desde la primera sesión; el lifting se consolida con la constancia.")],
-  related=["ipl", "hifu", "limpieza-saori"]),
+  related=["masaje-bruxismo", "hifu", "limpieza-saori"]),
+
+ dict(
+  slug="masaje-bruxismo", name="Masaje para el bruxismo", accent="mandíbula sin tensión", cat="Facial", img="kinesio.jpg",
+  eyebrow="Masaje intrabucal",
+  tagline="Si aprietas o rechinas los dientes, este masaje de 40 minutos libera la tensión desde el pecho y el cuello hasta la mandíbula, con trabajo intrabucal.",
+  chips=["Masaje intrabucal", "40 minutos", "50 €"],
+  intro=[
+   "El bruxismo es el hábito de apretar o rechinar los dientes, de día o mientras duermes. Con el tiempo, la mandíbula se carga y esa tensión sube a la cara y baja al cuello.",
+   "En esta sesión liberamos esa tensión paso a paso: empezamos por el pecho y el cuello, seguimos con un masaje facial y terminamos con un masaje intrabucal, trabajando desde dentro de la boca los músculos que se cargan al apretar."],
+  facts=[("Duración", "Unos 40 minutos"), ("Precio", "50 €"), ("Técnica", "Manual e intrabucal"), ("Zona", "Pecho, cuello, rostro y mandíbula")],
+  benefits=[
+   ("Mandíbula relajada", "Suelta la tensión acumulada en los músculos que se cargan al apretar."),
+   ("Alivio del bruxismo", "Pensado para quien aprieta o rechina los dientes y nota la zona tensa o cansada."),
+   ("Cuello y pecho liberados", "Trabajamos también las zonas donde se acumula la tensión que viene de la mandíbula."),
+   ("Rostro más descansado", "Al liberar la mandíbula, la expresión se suaviza y el rostro se relaja."),
+   ("100% manual", "Sin aparatos: solo técnica, con guantes y máxima higiene."),
+   ("Sesión propia", "Puedes reservarlo solo, sin necesidad de otro tratamiento.")],
+  body_title="Qué incluye tu sesión",
+  body_text="Unos 40 minutos dedicados a soltar la tensión de arriba abajo, siempre adaptados a tu sensibilidad.",
+  body_points=["Liberaciones desde el pecho y el cuello", "Masaje facial", "Masaje intrabucal de la mandíbula", "50 € la sesión"],
+  steps=[
+   ("Te escuchamos", "Nos cuentas cuándo aprietas, dónde lo notas y cómo te levantas."),
+   ("Pecho y cuello", "Empezamos liberando las zonas donde se acumula la tensión."),
+   ("Masaje facial", "Relajamos la musculatura del rostro y la zona de la mandíbula."),
+   ("Masaje intrabucal", "Trabajamos desde dentro de la boca, con guantes y con suavidad.")],
+  ideal=["Bruxismo: aprietas o rechinas los dientes", "Mandíbula cargada o cansada al despertar", "Tensión en cara y cuello por estrés", "Quienes ya usan férula y quieren complementar", "Rostro con gesto tenso"],
+  before=["Cuéntanos si tienes dolor en la mandíbula o algún tratamiento dental reciente", "Ven sin maquillaje si es posible"],
+  after=["Bebe agua y descansa", "Evita chicles y alimentos muy duros ese día"],
+  caution="Si tienes lesiones en la boca, una intervención dental reciente o dolor articular intenso, cuéntanoslo antes de empezar. Este masaje es un complemento y no sustituye la valoración de tu dentista.",
+  faqs=[
+   ("¿Cuánto dura y cuánto cuesta?", "Unos 40 minutos y cuesta 50 €."),
+   ("¿Puedo reservarlo solo?", "Sí, es una sesión propia. No necesitas hacerte otro tratamiento."),
+   ("¿Es molesto el masaje intrabucal?", "Se hace con guantes y con suavidad, adaptándonos siempre a tu sensibilidad."),
+   ("¿Sustituye a la férula?", "No. Es un complemento para liberar tensión; sigue siempre las indicaciones de tu dentista.")],
+  related=["kinesiolifting-facial", "limpieza-saori", "hifu"]),
 
  dict(
   slug="ipl", name="IPL", accent="luz pulsada facial", cat="Facial", img="ipl.jpg",
@@ -307,7 +336,7 @@ SERVICES = [
   slug="limpieza-saori", name="Limpieza Saori", accent="el despertar de la piel", cat="Limpieza", img="limpieza-saori.jpg",
   eyebrow="El despertar de la piel",
   tagline="Nuestra limpieza facial insignia: maniobras suaves que eliminan células muertas e impurezas, para que tu piel se oxigene y recupere su luminosidad.",
-  chips=["Maniobras suaves", "Oxigena la piel", "Luminosidad"],
+  chips=["Diagnóstico gratis", "Maniobras suaves", "Luminosidad"],
   intro=[
    "El despertar de la piel: realizamos una limpieza facial a través de maniobras suaves que eliminarán células muertas e impurezas, permitiendo que la piel se oxigene y recupere su luminosidad.",
    "Es el primer paso ideal de cualquier protocolo y una forma excelente de conocer tu piel con nuestro diagnóstico facial."],
@@ -318,10 +347,10 @@ SERVICES = [
    ("Recupera luminosidad", "Un rostro más fresco y luminoso."),
    ("Suave y relajante", "Maniobras agradables y calmantes."),
    ("Prepara la piel", "Mejora la absorción de tratamientos posteriores."),
-   ("Diagnóstico incluido", "Aprovechamos para valorar tu piel.")],
+   ("Diagnóstico gratis", "Incluye el diagnóstico de tu piel con nuestra máquina, que normalmente cuesta 20 €.")],
   body_title="Primer paso de tu protocolo",
   body_text="Una limpieza profunda y respetuosa deja la piel preparada para recibir cualquier otro tratamiento.",
-  body_points=["Perfecta como tratamiento de mantenimiento", "Base para dermapen, IPL o electroporación", "Diagnóstico facial personalizado", "Piel fresca desde la primera sesión"],
+  body_points=["Perfecta como tratamiento de mantenimiento", "Base para dermapen, IPL o electroporación", "Diagnóstico de tu piel gratis", "Piel fresca desde la primera sesión"],
   steps=[
    ("Diagnóstico", "Observamos tu tipo de piel y necesidades."),
    ("Limpieza y preparación", "Desmaquillado y limpieza profunda."),
@@ -335,14 +364,15 @@ SERVICES = [
    ("¿Cada cuánto conviene hacerla?", "Lo recomendamos según tu tipo de piel; en el diagnóstico te damos una pauta personalizada."),
    ("¿Es apta para piel sensible?", "Sí, adaptamos las maniobras y los productos a tu sensibilidad."),
    ("¿Duele?", "No, son maniobras suaves y relajantes."),
-   ("¿Puedo combinarla con otros tratamientos?", "Es la base perfecta para cualquier protocolo.")],
+   ("¿Puedo combinarla con otros tratamientos?", "Es la base perfecta para cualquier protocolo."),
+   ("¿Incluye el diagnóstico?", "Sí. Con tu limpieza facial el diagnóstico de tu piel es gratis; por separado cuesta 20 €.")],
   related=["limpieza-zensy", "punta-de-diamante", "electroporacion"]),
 
  dict(
   slug="limpieza-zensy", name="Limpieza Zensy", accent="ultrasonidos", cat="Limpieza", img="limpieza-zensy.jpg",
   eyebrow="Limpieza ultrasónica",
   tagline="Vibraciones ultrasónicas de alta frecuencia que eliminan impurezas, exceso de sebo y restos alojados en los poros, con sensación de ligereza y frescura.",
-  chips=["Ultrasónica", "Poros limpios", "Piel fresca"],
+  chips=["Diagnóstico gratis", "Ultrasónica", "Poros limpios"],
   intro=[
    "Mediante vibraciones ultrasónicas de alta frecuencia, se eliminan impurezas, exceso de sebo y restos alojados en los poros.",
    "ZENSY actúa donde la limpieza manual no alcanza, todo ello acompañado de una sensación de ligereza, calma y frescura absoluta."],
@@ -353,7 +383,8 @@ SERVICES = [
    ("Llega más lejos", "Actúa donde la limpieza manual no alcanza."),
    ("Sensación de ligereza", "Piel fresca y despejada."),
    ("Calma", "Tratamiento relajante."),
-   ("Piel preparada", "Mejora la absorción de activos.")],
+   ("Piel preparada", "Mejora la absorción de activos."),
+   ("Diagnóstico gratis", "Incluye el diagnóstico de tu piel con nuestra máquina, que normalmente cuesta 20 €.")],
   body_title="Ideal para piel mixta o grasa",
   body_text="Si tu piel tiende a brillos, poros visibles o imperfecciones, Zensy es una de nuestras mejores aliadas.",
   body_points=["Poros visiblemente más limpios", "Control del exceso de sebo", "Piel más equilibrada", "Mantenimiento regular recomendado"],
@@ -370,7 +401,8 @@ SERVICES = [
    ("¿Qué hace el ultrasonido?", "Vibra a alta frecuencia y ayuda a eliminar impurezas y sebo de los poros."),
    ("¿Duele?", "No, la sensación es de calma y frescura."),
    ("¿Se combina con la limpieza Saori?", "Sí, podemos integrarla en tu protocolo."),
-   ("¿Cada cuánto?", "Lo definimos en tu diagnóstico, según tu piel.")],
+   ("¿Cada cuánto?", "Lo definimos en tu diagnóstico, según tu piel."),
+   ("¿Incluye el diagnóstico?", "Sí. Con tu limpieza facial el diagnóstico de tu piel es gratis; por separado cuesta 20 €.")],
   related=["limpieza-saori", "punta-de-diamante", "dermapen"]),
 
  dict(
@@ -451,7 +483,7 @@ SERVICES = [
 BY_SLUG = {s["slug"]: s for s in SERVICES}
 
 MENU_GROUPS = [
- ("Facial y rejuvenecimiento", ["kinesiolifting-facial", "ipl", "dermapen", "radiofrecuencia-fraccionada", "electroporacion", "biopen-ems"]),
+ ("Facial y rejuvenecimiento", ["kinesiolifting-facial", "masaje-bruxismo", "ipl", "dermapen", "radiofrecuencia-fraccionada", "electroporacion", "biopen-ems"]),
  ("Facial y corporal", ["hifu", "diatermia"]),
  ("Limpiezas", ["limpieza-saori", "limpieza-zensy", "punta-de-diamante"]),
  ("Depilación", ["depilacion-ipl"]),

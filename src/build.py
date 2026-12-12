@@ -24,7 +24,7 @@ def wa(msg):
 DIAG = wa("Hola, quiero pedir mi diagnóstico facial")
 
 def ticker_items():
-    items = ["✦ Pide tu diagnóstico facial sin ningún compromiso", "★ 5,0 en Google · 75 opiniones",
+    items = ["✦ Diagnóstico de tu piel: 20 € · gratis con tu limpieza facial", "★ 5,0 en Google · 75 opiniones",
              "✦ Edición limitada: Protocolo Dermapen Total Face &amp; Lips", "✦ Depilación IPL desde 10 €",
              "✦ C/ Diego de Almagro 15, local · Huelva", "✦ HIFU · Diatermia · Radiofrecuencia fraccionada", "☎ 654 76 73 32"]
     return "".join(f"<span>{i}</span>" for i in items * 2)
@@ -45,7 +45,7 @@ def header(prefix="", dark=False):
       <div class="mcols">{cols}</div>
       <a class="mfeat" href="{DIAG}" target="_blank" rel="noopener">
         <img src="{prefix}assets/emblema.jpg" alt="">
-        <div><em>Todo empieza aquí</em><b>Diagnóstico facial</b><span>Sin ningún compromiso. Te aconsejamos el plan exacto para tu piel.</span><i>Reservar ahora →</i></div>
+        <div><em>Todo empieza aquí</em><b>Diagnóstico facial</b><span>20 €, o gratis con tu limpieza facial. Te preparamos el plan exacto para tu piel.</span><i>Reservar ahora →</i></div>
       </a></div></div>'''
     # menú móvil
     m_acc = ""
@@ -257,7 +257,7 @@ def service_page(sv):
       <div class="hero-actions"><a class="btn btn-gold" href="{msg}" target="_blank" rel="noopener">Pedir cita</a><a class="btn btn-light" href="#que-es">Saber más ↓</a></div>
     </div>
     <div class="shero-photo"><div class="arch"><img src="assets/{sv["img"]}" alt="{E(sv["name"])}"></div>
-      <span class="float f1">★ 5,0 · 75 opiniones</span><span class="float f2">Diagnóstico sin compromiso</span></div>
+      <span class="float f1">★ 5,0 · 75 opiniones</span><span class="float f2">Diagnóstico gratis con tu limpieza</span></div>
   </div>
 </section>
 <div class="factbar"><div class="wrap facts">{facts}</div></div>
@@ -282,7 +282,7 @@ def service_page(sv):
 
 <section class="sec" id="proceso"><div class="wrap two">
   <div class="reveal"><p class="eyebrow">Tu momento Saori</p><h2>Cómo es <span class="script">tu sesión</span></h2>
-    <p>Todo empieza con tu diagnóstico facial: sin prisas y sin compromiso. Después, cada sesión es un momento para ti, siempre adaptado a tu piel.</p></div>
+    <p>Todo empieza con tu diagnóstico: analizamos tu piel con nuestra máquina y te preparamos tu protocolo, tu presupuesto y los productos que lo complementan. Después, cada sesión es un momento para ti, siempre adaptado a tu piel.</p></div>
   <ol class="steps">{steps}</ol>
 </div></section>
 
@@ -314,7 +314,7 @@ def service_page(sv):
 
 <section class="cta"><div class="wrap cta-in reveal">
   <img src="assets/lotus-saori.png" alt="">
-  <div><h2>¿Lista para <span class="script">redescubrir tu piel?</span></h2><p>Pide tu diagnóstico facial y te aconsejamos sin ningún compromiso. Aquí te ayudamos a cuidar tu piel.</p></div>
+  <div><h2>¿Lista para <span class="script">redescubrir tu piel?</span></h2><p>Pide tu diagnóstico (20 €, o gratis con tu limpieza facial) y te preparamos el plan exacto para tu piel. Aquí te ayudamos a cuidarla.</p></div>
   <div class="hero-actions"><a class="btn btn-gold" href="{msg}" target="_blank" rel="noopener">Pedir cita por WhatsApp</a><a class="btn btn-light" href="tel:+34654767332">654 76 73 32</a></div>
 </div></section>
 </main>

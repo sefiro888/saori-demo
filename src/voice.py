@@ -79,7 +79,7 @@ V = {
  "limpieza-saori": dict(
   tagline="El despertar de tu piel. Una limpieza de maniobras suaves que elimina lo que sobra para que tu piel respire y recupere su luz.",
   intro=["El despertar de la piel: una limpieza facial con maniobras suaves que elimina células muertas e impurezas, para que tu piel se oxigene y recupere su luminosidad.",
-         "Es el mejor primer paso en Saori, y una forma preciosa de conocernos mientras hacemos tu diagnóstico facial."],
+         "Es el mejor primer paso en Saori, y además incluye gratis el diagnóstico de tu piel con nuestra máquina."],
   body_text="Una limpieza profunda y respetuosa deja tu piel lista para recibir cualquier otro tratamiento. Y ella te lo agradece.",
   steps=[("Te escuchamos", "Charlamos y miramos tu tipo de piel y lo que necesita."),
          ("Preparamos tu piel", "Desmaquillado y limpieza profunda."),
@@ -88,7 +88,7 @@ V = {
  "limpieza-zensy": dict(
   tagline="Frescura absoluta. Vibraciones ultrasónicas que llegan donde la limpieza manual no alcanza y dejan tus poros despejados.",
   intro=["Con vibraciones ultrasónicas de alta frecuencia, Zensy elimina impurezas, exceso de sebo y restos alojados en los poros.",
-         "Actúa donde la limpieza manual no llega, y lo hace con una sensación de ligereza, calma y frescura absoluta."],
+         "Actúa donde la limpieza manual no llega, y lo hace con una sensación de ligereza, calma y frescura absoluta. Además, incluye gratis el diagnóstico de tu piel."],
   body_text="Si tu piel tiene brillos, poros visibles o imperfecciones, Zensy se convierte en una de tus mejores aliadas.",
   steps=[("Te escuchamos", "Miramos tu piel y las zonas más congestionadas."),
          ("Preparamos tu piel", "Limpiamos e hidratamos antes de empezar."),
