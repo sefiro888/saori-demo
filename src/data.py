@@ -211,6 +211,55 @@ SERVICES = [
   related=["hifu", "ipl", "dermapen"]),
 
  dict(
+  slug="tratamientos-faciales", name="Tratamientos faciales", accent="manchas, sensibilidad e hidratación", cat="Facial", img="electroporacion.jpg",
+  eyebrow="Faciales a medida",
+  tagline="Tratamientos faciales en cabina para cada necesidad de tu piel: manchas y melasma, luminosidad, pieles sensibles e hidratación profunda.",
+  chips=["Manchas y melasma", "Pieles sensibles", "Hidratación"],
+  intro=[
+   "No todas las pieles necesitan lo mismo. Por eso tenemos tratamientos faciales pensados para cada caso: para las manchas y el melasma, para dar luz a una piel apagada, para calmar las pieles sensibles y para devolver la hidratación a la piel.",
+   "En tu diagnóstico vemos qué necesita tu piel y te recomendamos el tratamiento que mejor encaja contigo."],
+  facts=[("Zona", "Rostro"), ("Desde", "54 €"), ("Para", "Cada tipo de piel"), ("Antes", "Diagnóstico de tu piel")],
+  benefits=[
+   ("Manchas y melasma", "Exfoliación Pro y Bright despigmentante trabajan las manchas y el melasma."),
+   ("Piel luminosa", "Bright iluminador devuelve la luz a la piel apagada."),
+   ("Calma para pieles sensibles", "Un tratamiento suave para pieles sensibles y con rosácea."),
+   ("Hidratación profunda", "Hidrata y repara la barrera de la piel."),
+   ("Tono más uniforme", "Una piel más igualada y con mejor textura."),
+   ("A tu medida", "Elegimos el tratamiento según tu diagnóstico.")],
+  focus_nav="Tratamientos", focus_eyebrow="Elige el tuyo", focus_title="Nuestros", focus_accent="tratamientos faciales",
+  focus_text="Cada uno está pensado para una necesidad concreta de tu piel.",
+  focus=[
+   ("Exfoliación Pro", "Renueva la piel y trabaja el melasma y las manchas, con efecto iluminador."),
+   ("Bright despigmentante", "Para atenuar las manchas y unificar el tono."),
+   ("Bright iluminador", "Para devolver la luz a una piel apagada."),
+   ("Pieles sensibles y rosácea", "Calma la piel y reduce las rojeces, con mucha suavidad."),
+   ("Hidratante y reparador de barrera", "Hidrata en profundidad y refuerza la barrera natural de la piel.")],
+  body_title="¿Cuál es el tuyo?",
+  body_text="Si no sabes cuál elegir, no te preocupes: lo vemos juntas en tu diagnóstico.",
+  body_points=["Analizamos tu piel con nuestra máquina", "Te recomendamos el tratamiento que necesita", "Te damos la rutina para casa", "Diagnóstico gratis con tu limpieza facial"],
+  steps=[
+   ("Diagnóstico", "Vemos el estado de tu piel y lo que quieres mejorar."),
+   ("Limpieza", "Preparamos la piel para el tratamiento."),
+   ("Tratamiento", "Aplicamos el protocolo que necesita tu piel."),
+   ("Cierre", "Terminamos con hidratación, protección y consejos para casa.")],
+  ideal=["Manchas o melasma", "Piel apagada o sin luz", "Piel sensible o con rosácea", "Piel deshidratada o tirante", "Quienes buscan un facial a medida"],
+  before=["Ven sin maquillaje si es posible", "Cuéntanos qué productos usas en casa"],
+  after=["Hidratación y protección solar", "Sigue la rutina que te recomendemos"],
+  caution="En tu diagnóstico valoramos tu piel para elegir el tratamiento adecuado.",
+  faqs=[
+   ("¿Cuál me conviene?", "Depende de tu piel. En tu diagnóstico te recomendamos el que mejor encaja contigo."),
+   ("¿Sirven para el melasma?", "Sí. La Exfoliación Pro y el Bright despigmentante trabajan el melasma y las manchas."),
+   ("¿Tengo la piel sensible, puedo hacerme uno?", "Sí, tenemos un tratamiento pensado para pieles sensibles y con rosácea.")],
+  packs=dict(eyebrow="Precios", title="Precios", accent="tratamientos faciales",
+   text="Precio por sesión. Te recomendamos el tuyo en tu diagnóstico.",
+   items=[("Manchas", "Exfoliación Pro", "Melasma, manchas y efecto iluminador", "70 €"),
+          ("Manchas", "Bright despigmentante", "Atenúa manchas y unifica el tono", "70 €"),
+          ("Luz", "Bright iluminador", "Piel apagada", "54 €"),
+          ("Calma", "Pieles sensibles y rosácea", "Calma y reduce rojeces", "69 €"),
+          ("Hidratación", "Hidratante y reparador de barrera", "Piel deshidratada", "59 €")]),
+  related=["limpieza-saori", "ipl", "electroporacion"]),
+
+ dict(
   slug="ipl", name="IPL", accent="luz pulsada facial", cat="Facial", img="ipl.jpg",
   eyebrow="Luz pulsada facial",
   tagline="Luz pulsada intensa para una piel más uniforme, luminosa y con ese efecto buena cara.",
@@ -218,7 +267,7 @@ SERVICES = [
   intro=[
    "La IPL facial es un tratamiento de luz pulsada intensa que actúa sobre la superficie de la piel.",
    "La IPL mejora manchas, rojeces, acné, poro y tono apagado, aportando una piel más uniforme y luminosa."],
-  facts=[("Zona", "Rostro"), ("Tecnología", "Luz pulsada intensa"), ("Trabaja", "Manchas, rojeces y firmeza"), ("Efecto", "Buena cara")],
+  facts=[("Zona", "Rostro, espalda y axilas"), ("Tecnología", "Luz pulsada intensa"), ("Trabaja", "Manchas, rojeces, acné y firmeza"), ("Efecto", "Buena cara")],
   benefits=[
    ("Unifica el tono y atenúa manchas", "Elimina o aclara hiperpigmentaciones superficiales como léntigos solares, pecas y manchas provocadas por el fotoenvejecimiento."),
    ("Reduce rojeces y alteraciones vasculares", "Cierra pequeños capilares dilatados (telangiectasias o arañas vasculares) y calma la rojez difusa asociada a la cuperosis o rosácea leve."),
@@ -244,6 +293,17 @@ SERVICES = [
    ("¿Qué puedo esperar?", "Una piel más uniforme y luminosa, de forma progresiva sesión a sesión."),
    ("¿Debo evitar el sol?", "Sí, la protección solar es clave antes y después. Te daremos pautas concretas."),
    ("¿Cuántas sesiones hacen falta?", "Se define en el diagnóstico según tu piel y tu objetivo.")],
+  focus_nav="Cuerpo", focus_eyebrow="IPL también en el cuerpo", focus_title="Espalda y axilas", focus_accent="con luz pulsada",
+  focus_text="La IPL no es solo para el rostro: también tratamos el acné en la espalda y las axilas más oscuras.",
+  focus=[
+   ("IPL acné en espalda", "Tratamos el acné de la espalda y las marcas y manchas que deja."),
+   ("IPL manchas en axilas", "Para las personas que tienen las axilas más oscuras: ayuda a aclarar y unificar el tono.")],
+  packs=dict(eyebrow="Precios", title="Precios", accent="IPL",
+   text="Cada sesión se adapta a tu piel después de tu diagnóstico.",
+   items=[("Rostro", "IPL rejuvenecedor", "Manchas, rojeces y efecto buena cara", "70 €"),
+          ("Rostro", "IPL acné", "Acné activo y marcas en el rostro", "70 €"),
+          ("Cuerpo", "IPL acné en espalda", "Acné y manchas en la espalda", "90 €"),
+          ("Cuerpo", "IPL manchas en axilas", "Axilas más oscuras", "45 €")]),
   related=["dermapen", "limpieza-saori", "electroporacion"]),
 
  dict(
@@ -438,6 +498,14 @@ SERVICES = [
    ("¿Incluye el diagnóstico?", "Sí. Con tu limpieza facial el diagnóstico de tu piel es gratis; por separado cuesta 20 €.")],
   videos=[("limpieza-sesion", "Así es tu limpieza Saori", "Una limpieza profunda, paso a paso, pensada para tu tipo de piel."),
           ("limpieza-poros", "Poros más limpios en una sesión", "Mira el antes y el después de cerca: menos impurezas, poros despejados y una piel con más luz.")],
+  packs=dict(eyebrow="Precios", title="Nuestras", accent="limpiezas",
+   text="Faciales y corporales. Y en cualquier limpieza facial, tu diagnóstico es gratis.",
+   items=[("Facial", "Limpieza Saori", "Limpieza profunda con maniobras suaves", "58 €"),
+          ("Facial", "Limpieza Zensy", "Limpieza ultrasónica para poros y sebo", "68 €"),
+          ("Facial", "Limpieza Hidrafacial", "Limpieza facial profunda Hidrafacial", "80 €"),
+          ("Suplemento", "Punta de diamante", "Añádela a cualquier limpieza facial", "+15 €"),
+          ("Corporal", "Limpieza de espalda", "Limpieza profunda de la espalda", "90 €"),
+          ("Corporal", "Limpieza de axilas", "Limpieza profunda de las axilas", "55 €")]),
   related=["limpieza-zensy", "punta-de-diamante", "electroporacion"]),
 
  dict(
@@ -476,6 +544,14 @@ SERVICES = [
    ("¿Se combina con la limpieza Saori?", "Sí, podemos integrarla en tu protocolo."),
    ("¿Cada cuánto?", "Lo definimos en tu diagnóstico, según tu piel."),
    ("¿Incluye el diagnóstico?", "Sí. Con tu limpieza facial el diagnóstico de tu piel es gratis; por separado cuesta 20 €.")],
+  packs=dict(eyebrow="Precios", title="Nuestras", accent="limpiezas",
+   text="Faciales y corporales. Y en cualquier limpieza facial, tu diagnóstico es gratis.",
+   items=[("Facial", "Limpieza Saori", "Limpieza profunda con maniobras suaves", "58 €"),
+          ("Facial", "Limpieza Zensy", "Limpieza ultrasónica para poros y sebo", "68 €"),
+          ("Facial", "Limpieza Hidrafacial", "Limpieza facial profunda Hidrafacial", "80 €"),
+          ("Suplemento", "Punta de diamante", "Añádela a cualquier limpieza facial", "+15 €"),
+          ("Corporal", "Limpieza de espalda", "Limpieza profunda de la espalda", "90 €"),
+          ("Corporal", "Limpieza de axilas", "Limpieza profunda de las axilas", "55 €")]),
   related=["limpieza-saori", "punta-de-diamante", "dermapen"]),
 
  dict(
@@ -512,6 +588,14 @@ SERVICES = [
    ("¿Se nota al momento?", "Sí, el tacto seda es inmediato."),
    ("¿Potencia otros tratamientos?", "Sí, potencia x2 los resultados."),
    ("¿Es para todo tipo de piel?", "Se adapta tras valorar tu piel en el diagnóstico.")],
+  packs=dict(eyebrow="Precios", title="Nuestras", accent="limpiezas",
+   text="Faciales y corporales. Y en cualquier limpieza facial, tu diagnóstico es gratis.",
+   items=[("Facial", "Limpieza Saori", "Limpieza profunda con maniobras suaves", "58 €"),
+          ("Facial", "Limpieza Zensy", "Limpieza ultrasónica para poros y sebo", "68 €"),
+          ("Facial", "Limpieza Hidrafacial", "Limpieza facial profunda Hidrafacial", "80 €"),
+          ("Suplemento", "Punta de diamante", "Añádela a cualquier limpieza facial", "+15 €"),
+          ("Corporal", "Limpieza de espalda", "Limpieza profunda de la espalda", "90 €"),
+          ("Corporal", "Limpieza de axilas", "Limpieza profunda de las axilas", "55 €")]),
   related=["limpieza-saori", "limpieza-zensy", "electroporacion"]),
 
  dict(
@@ -559,7 +643,7 @@ SERVICES = [
 BY_SLUG = {s["slug"]: s for s in SERVICES}
 
 MENU_GROUPS = [
- ("Facial y rejuvenecimiento", ["kinesiolifting-facial", "masaje-bruxismo", "plasma-pen", "ipl", "dermapen", "radiofrecuencia-fraccionada", "biopen-ems"]),
+ ("Facial y rejuvenecimiento", ["tratamientos-faciales", "kinesiolifting-facial", "masaje-bruxismo", "plasma-pen", "ipl", "dermapen", "radiofrecuencia-fraccionada", "biopen-ems"]),
  ("Facial y corporal", ["hifu", "diatermia", "electroporacion"]),
  ("Limpiezas", ["limpieza-saori", "limpieza-zensy", "punta-de-diamante"]),
  ("Depilación", ["depilacion-ipl"]),
