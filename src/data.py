@@ -233,7 +233,8 @@ SERVICES = [
    ("¿Se puede aplicar en labios?", "Sí, existe un protocolo específico: Dermapen Total Face & Lips."),
    ("¿Cuándo veo resultados?", "La piel se va renovando de forma progresiva; el efecto se consolida con la constancia."),
    ("¿Cuántas sesiones necesito?", "Depende de tu objetivo; lo definimos en tu diagnóstico facial.")],
-  videos=[("dermapen-dispositivo", "Material de un solo uso en cada sesión", "Preparamos el dermapen delante de ti con un cartucho nuevo, siempre con guantes y la máxima higiene.")],
+  videos=[("dermapen-labios", "Dermapen en rostro y labios", "Microagujas que estimulan la piel y ayudan a que los activos penetren mejor."),
+          ("dermapen-dispositivo", "Material de un solo uso en cada sesión", "Preparamos el dermapen delante de ti con un cartucho nuevo, siempre con guantes y la máxima higiene.")],
   related=["ipl", "radiofrecuencia-fraccionada", "electroporacion"]),
 
  dict(
@@ -274,7 +275,8 @@ SERVICES = [
    ("¿Reduce los poros?", "Ayuda a reducir el poro y a suavizar irregularidades."),
    ("¿Es doloroso?", "Se percibe calor y leve molestia, que adaptamos a tu sensibilidad."),
    ("¿Se combina con otros tratamientos?", "Sí. Lo ajustamos en tu diagnóstico para sacar el máximo partido.")],
-  videos=[("radiofrecuencia-sesion", "Así es una sesión de radiofrecuencia fraccionada", "Microagujas que llevan la radiofrecuencia al interior de la piel para regenerarla desde dentro, y un cierre con cosmética y masaje para calmarla.")],
+  videos=[("radiofrecuencia-acne", "Sesión en una piel con acné", "Trabajamos la piel con microagujas y radiofrecuencia para mejorar marcas y textura."),
+          ("radiofrecuencia-sesion", "Así es una sesión de radiofrecuencia fraccionada", "Microagujas que llevan la radiofrecuencia al interior de la piel para regenerarla desde dentro, y un cierre con cosmética y masaje para calmarla.")],
   related=["dermapen", "electroporacion", "hifu"]),
 
  dict(
@@ -387,7 +389,8 @@ SERVICES = [
    ("¿Duele?", "No, son maniobras suaves y relajantes."),
    ("¿Puedo combinarla con otros tratamientos?", "Es la base perfecta para cualquier protocolo."),
    ("¿Incluye el diagnóstico?", "Sí. Con tu limpieza facial el diagnóstico de tu piel es gratis; por separado cuesta 20 €.")],
-  videos=[("limpieza-poros", "Poros más limpios en una sesión", "Mira el antes y el después de cerca: menos impurezas, poros despejados y una piel con más luz.")],
+  videos=[("limpieza-sesion", "Así es tu limpieza Saori", "Una limpieza profunda, paso a paso, pensada para tu tipo de piel."),
+          ("limpieza-poros", "Poros más limpios en una sesión", "Mira el antes y el después de cerca: menos impurezas, poros despejados y una piel con más luz.")],
   related=["limpieza-zensy", "punta-de-diamante", "electroporacion"]),
 
  dict(

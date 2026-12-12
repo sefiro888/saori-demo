@@ -238,11 +238,20 @@ def service_page(sv):
     </div>{('<div class="wrap">'+calc+'</div>') if calc else ''}</section>'''
     body += packs
     body += results_section(sv["slug"])
-    for vf, vt, vx in sv.get("videos", []):
+    vids = sv.get("videos", [])
+    if len(vids) == 1:
+        vf, vt, vx = vids[0]
         body += f'''<section class="sec" id="en-video"><div class="wrap"><div class="centro-vid vid-sec reveal">
       <video src="assets/videos/{vf}.mp4" poster="assets/videos/{vf}.jpg" autoplay muted loop playsinline preload="metadata" aria-label="{E(vt)}"></video>
       <div><p class="eyebrow">En vídeo</p><h3>{E(vt)}</h3><p>{E(vx)}</p><a class="btn btn-gold" href="{msg}" target="_blank" rel="noopener">Pedir cita</a></div>
     </div></div></section>'''
+    elif vids:
+        figs = "".join(f'<figure class="vid reveal"><video src="assets/videos/{vf}.mp4" poster="assets/videos/{vf}.jpg" autoplay muted loop playsinline preload="metadata" aria-label="{E(vt)}"></video><figcaption><b>{E(vt)}</b><br>{E(vx)}</figcaption></figure>' for vf, vt, vx in vids)
+        body += f'''<section class="sec" id="en-video"><div class="wrap">
+      <div class="head reveal"><p class="eyebrow">En vídeo</p><h2>Así lo hacemos <span class="script">en Saori</span></h2></div>
+      <div class="vids">{figs}</div>
+      <p style="text-align:center;margin-top:30px"><a class="btn btn-gold" href="{msg}" target="_blank" rel="noopener">Pedir cita</a></p>
+    </div></section>'''
     return f'''{head(f"{sv['name']} en Huelva · Estética Avanzada Saori", sv["tagline"], slug=s + '.html')}
 <body class="page-service">
 {header(dark=True)}
