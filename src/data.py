@@ -110,7 +110,7 @@ SERVICES = [
   caution="Informa de cualquier lesión, afección cutánea activa o tratamiento reciente. Adaptamos las maniobras a cada persona.",
   faqs=[
    ("¿Se usa aparatología?", "No. Es un método completamente manual, sin aparatos ni productos químicos."),
-   ("¿Hacéis masaje para el bruxismo?", "Sí, como sesión propia: el masaje para el bruxismo dura unos 40 minutos y cuesta 50 €. Incluye liberaciones de pecho y cuello, masaje facial e intrabucal."),
+   ("¿Hacéis masaje para el bruxismo?", "Sí, como sesión propia: el masaje para el bruxismo dura unos 40 minutos y cuesta 55 €. Incluye liberaciones de pecho y cuello, masaje facial e intrabucal."),
    ("¿Es solo para mujeres?", "Para nada. Es apto para cualquier persona que quiera definir su rostro y relajarse."),
    ("¿Se puede combinar con otros tratamientos?", "Sí, encaja muy bien como complemento de HIFU, dermapen o limpiezas."),
    ("¿Cuándo se nota?", "Muchas personas aprecian la relajación y una mejor expresión desde la primera sesión; el lifting se consolida con la constancia.")],
@@ -120,11 +120,11 @@ SERVICES = [
   slug="masaje-bruxismo", name="Masaje para el bruxismo", accent="mandíbula sin tensión", cat="Facial", img="kinesio.jpg",
   eyebrow="Masaje intrabucal",
   tagline="Si aprietas o rechinas los dientes, este masaje de 40 minutos libera la tensión desde el pecho y el cuello hasta la mandíbula, con trabajo intrabucal.",
-  chips=["Masaje intrabucal", "40 minutos", "50 €"],
+  chips=["Masaje intrabucal", "40 minutos", "55 €"],
   intro=[
    "El bruxismo es el hábito de apretar o rechinar los dientes, de día o mientras duermes. Con el tiempo, la mandíbula se carga y esa tensión sube a la cara y baja al cuello.",
    "En esta sesión liberamos esa tensión paso a paso: empezamos por el pecho y el cuello, seguimos con un masaje facial y terminamos con un masaje intrabucal, trabajando desde dentro de la boca los músculos que se cargan al apretar."],
-  facts=[("Duración", "Unos 40 minutos"), ("Precio", "50 €"), ("Técnica", "Manual e intrabucal"), ("Zona", "Pecho, cuello, rostro y mandíbula")],
+  facts=[("Duración", "Unos 40 minutos"), ("Precio", "55 €"), ("Técnica", "Manual e intrabucal"), ("Zona", "Pecho, cuello, rostro y mandíbula")],
   benefits=[
    ("Mandíbula relajada", "Suelta la tensión acumulada en los músculos que se cargan al apretar."),
    ("Alivio del bruxismo", "Pensado para quien aprieta o rechina los dientes y nota la zona tensa o cansada."),
@@ -134,7 +134,7 @@ SERVICES = [
    ("Sesión propia", "Puedes reservarlo solo, sin necesidad de otro tratamiento.")],
   body_title="Qué incluye tu sesión",
   body_text="Unos 40 minutos dedicados a soltar la tensión de arriba abajo, siempre adaptados a tu sensibilidad.",
-  body_points=["Liberaciones desde el pecho y el cuello", "Masaje facial", "Masaje intrabucal de la mandíbula", "50 € la sesión"],
+  body_points=["Liberaciones desde el pecho y el cuello", "Masaje facial", "Masaje intrabucal de la mandíbula", "55 € la sesión"],
   steps=[
    ("Te escuchamos", "Nos cuentas cuándo aprietas, dónde lo notas y cómo te levantas."),
    ("Pecho y cuello", "Empezamos liberando las zonas donde se acumula la tensión."),
@@ -145,7 +145,7 @@ SERVICES = [
   after=["Bebe agua y descansa", "Evita chicles y alimentos muy duros ese día"],
   caution="Si tienes lesiones en la boca, una intervención dental reciente o dolor articular intenso, cuéntanoslo antes de empezar. Este masaje es un complemento y no sustituye la valoración de tu dentista.",
   faqs=[
-   ("¿Cuánto dura y cuánto cuesta?", "Unos 40 minutos y cuesta 50 €."),
+   ("¿Cuánto dura y cuánto cuesta?", "Unos 40 minutos y cuesta 55 €."),
    ("¿Puedo reservarlo solo?", "Sí, es una sesión propia. No necesitas hacerte otro tratamiento."),
    ("¿Es molesto el masaje intrabucal?", "Se hace con guantes y con suavidad, adaptándonos siempre a tu sensibilidad."),
    ("¿Sustituye a la férula?", "No. Es un complemento para liberar tensión; sigue siempre las indicaciones de tu dentista.")],
