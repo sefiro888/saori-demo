@@ -26,9 +26,9 @@ SERVICES = [
    ("Remodelación del contorno corporal", "Permite reducir centímetros y esculpir la silueta sin necesidad de incisiones ni tiempos de baja."),
    ("Reafirmación profunda", "Al generar calor controlado en la dermis profunda y el tejido conectivo, tensa la piel descolgada (muy útil tras pérdidas de peso o embarazos), evitando que quede vacía tras reducir volumen."),
    ("Mejora visible de la celulitis", "Ayuda a romper los septos fibrosos que tiran de la piel hacia abajo y mejora la estructura del tejido, alisando la piel de naranja.")],
-  body_title="HIFU corporal: flacidez localizada",
-  body_text="Además del rostro, el HIFU es perfecto para tratar la flacidez localizada en el cuerpo.",
-  body_points=["Reafirma la piel en zonas con descolgamiento", "Mejora el aspecto de la piel tras una pérdida de peso", "Ayuda a redefinir contornos corporales", "Estimula colágeno profundo, no solo superficial"],
+  body_title="Novedad en enero: HIFU 25D 360°",
+  body_text="Además de nuestro HIFU 12D, en enero llega el nuevo HIFU 25D 360°. Lleva incorporadas radiofrecuencia y corrientes EMS para trabajar todavía mejor el colágeno y la flacidez.",
+  body_points=["Ultrasonido focalizado, como el 12D", "Radiofrecuencia incorporada para estimular más colágeno", "Corrientes EMS para trabajar la flacidez", "Para rostro y cuerpo, con 20 € de diferencia por zona"],
   steps=[
    ("Diagnóstico", "Valoramos tu piel, tus zonas y el nivel de flacidez para diseñar el protocolo."),
    ("Preparación", "Limpiamos la zona y aplicamos el gel conductor para el ultrasonido."),
@@ -42,13 +42,17 @@ SERVICES = [
    ("¿Necesito cirugía o tiempo de recuperación?", "No. El HIFU es un tratamiento sin cirugía ni incisiones, pensado para que puedas retomar tu rutina."),
    ("¿Se puede aplicar en el cuerpo?", "Sí. Es ideal para flacidez localizada y para mejorar el aspecto de la piel tras una pérdida de peso."),
    ("¿Cuándo se notan los resultados?", "El efecto lifting es progresivo: el colágeno se va regenerando con las semanas. En el diagnóstico te orientamos según tu caso."),
-   ("¿Qué necesito para empezar?", "Hacerte antes un diagnóstico (20 €). Analizamos tu piel y te proponemos el protocolo más adecuado.")],
-  packs=dict(image="hifu-mini-packs.webp", eyebrow="Sesiones por zonas", title="Mini packs", accent="HIFU",
-   text="Si prefieres empezar por una zona concreta, tenemos mini packs de HIFU. Los precios son orientativos: en tu diagnóstico ajustamos el protocolo a tu caso.",
-   items=[("Pack 1", "Tercio superior", "Frente y ojos", "Desde 120 €"),
-          ("Pack 2", "Tercio inferior", "Mejillas, surco nasogeniano y mentón", "Desde 130 €"),
-          ("Pack 3", "Mentón", "Zona mentoniana", "Desde 45 €"),
-          ("Pack 4", "Cuello", "Reafirmación del cuello", "Desde 55 €")]),
+   ("¿Qué necesito para empezar?", "Hacerte antes un diagnóstico (20 €). Analizamos tu piel y te proponemos el protocolo más adecuado."),
+   ("¿Qué diferencia hay entre el HIFU 12D y el 25D?", "El nuevo HIFU 25D 360° lleva incorporadas radiofrecuencia y corrientes EMS, que ayudan a trabajar mejor el colágeno y la flacidez. Llega en enero y cuesta 20 € más por zona."),
+   ("¿Qué incluye el HIFU facial completo?", "El HIFU facial (230 €) trata el rostro. El facial completo (293 €) incluye además el mentón y el cuello.")],
+  packs=dict(image="hifu-mini-packs.webp", eyebrow="Sesiones por zonas", title="Precios", accent="HIFU",
+   text="Puedes empezar por una zona concreta o tratar todo el rostro. Precios con HIFU 12D; con el nuevo HIFU 25D, 20 € más por zona.",
+   items=[("Pack 1", "Tercio superior", "Frente y ojos", "120 €"),
+          ("Pack 2", "Tercio inferior", "Mejillas, surco nasogeniano y mentón", "130 €"),
+          ("Pack 3", "Mentón", "Zona mentoniana", "45 €"),
+          ("Pack 4", "Cuello", "Reafirmación del cuello", "55 €"),
+          ("Facial", "Rostro", "Todo el rostro", "230 €"),
+          ("Facial completo", "Rostro, mentón y cuello", "El tratamiento facial más completo", "293 €")]),
   related=["diatermia", "radiofrecuencia-fraccionada", "biopen-ems"]),
 
  dict(
@@ -163,6 +167,48 @@ SERVICES = [
    ("¿Es molesto el masaje intrabucal?", "Se hace con guantes y con suavidad, adaptándonos siempre a tu sensibilidad."),
    ("¿Sustituye a la férula?", "No. Es un complemento para liberar tensión; sigue siempre las indicaciones de tu dentista.")],
   related=["kinesiolifting-facial", "limpieza-saori", "hifu"]),
+
+ dict(
+  slug="plasma-pen", name="Plasma Pen", accent="párpados, manchas y verrugas", cat="Facial", img="dermapen.jpg",
+  eyebrow="Precisión sin cirugía",
+  tagline="Un bolígrafo de plasma que, sin llegar a tocar la piel, aplica un calor muy preciso: tensa el párpado, renueva el colágeno y elimina manchas y pequeñas verrugas.",
+  chips=["Sin cirugía", "Párpados", "Manchas y verrugas"],
+  intro=[
+   "El Plasma Pen es un dispositivo con forma de bolígrafo que genera un pequeño arco de plasma. Sin llegar a tocar la piel, aplica un calor muy preciso y controlado en el punto exacto que queremos tratar.",
+   "Ese calor hace que la piel se contraiga y se tense al momento, y estimula la producción de colágeno, así que la zona se sigue renovando en las semanas siguientes. Lo usamos para el párpado y para eliminar manchas y pequeñas verrugas."],
+  facts=[("Zonas", "Párpados, manchas y verrugas"), ("Desde", "10 €"), ("Recuperación", "Entre 7 y 10 días"), ("Repetir", "A los 3 meses, si hace falta")],
+  benefits=[
+   ("Párpado más firme", "Tensa la piel del párpado entero, según cada caso, para una mirada más abierta."),
+   ("Arrugas finas", "Suaviza las arrugas finas y la flacidez leve de la zona."),
+   ("Adiós a las manchas", "Elimina manchas localizadas con mucha precisión."),
+   ("Verrugas fuera", "Quitamos pequeñas verrugas, siempre valoradas antes."),
+   ("Colágeno nuevo", "La piel se sigue renovando en las semanas siguientes."),
+   ("Sin cirugía", "Sin bisturí ni puntos: un tratamiento muy localizado.")],
+  focus_nav="Precios", focus_eyebrow="Precios", focus_title="Lo que tratamos", focus_accent="con Plasma Pen",
+  focus_text="Cada caso es distinto: en tu diagnóstico valoramos la zona y te decimos qué necesitas.",
+  focus=[
+   ("Plasma Pen en ojos · 120 €", "Tratamos el párpado entero, dependiendo de cada caso, para tensar la piel y suavizar arrugas."),
+   ("Verrugas · 120 €", "Una sesión de 30 minutos en la que quitamos todas las verrugas que se puedan en ese tiempo."),
+   ("Verruga pequeña · 10 €", "Si solo tienes una verruga pequeña, la quitamos de forma rápida."),
+   ("Mancha · 30 €", "Eliminamos una mancha localizada con mucha precisión.")],
+  body_title="Recuperación y sesiones",
+  body_text="Después del tratamiento salen unas pequeñas costritas en la zona: son parte del proceso y se caen solas.",
+  body_points=["Recuperación de entre 7 y 10 días, según la persona", "No arranques las costritas: se caen solas", "Si hace falta, otra sesión a los 3 meses", "Protección solar alta durante la recuperación"],
+  steps=[
+   ("Diagnóstico", "Valoramos la zona, el tipo de piel y lo que quieres tratar."),
+   ("Preparación", "Limpiamos la zona y la preparamos para que estés cómoda."),
+   ("Plasma Pen", "Aplicamos el plasma punto a punto, con mucha precisión."),
+   ("Cuidados", "Te explicamos cómo cuidar la zona durante la recuperación.")],
+  ideal=["Párpado con exceso de piel o flacidez leve", "Arrugas finas en el contorno de ojos", "Manchas localizadas", "Pequeñas verrugas benignas", "Quienes buscan una alternativa sin cirugía"],
+  before=["Ven sin maquillaje en la zona", "Evita el sol intenso los días previos", "Cuéntanos si tomas medicación o tienes tendencia a manchas"],
+  after=["No arranques las costritas", "Protección solar alta", "Evita maquillaje en la zona hasta que se curen las costritas", "Sigue las pautas que te indiquemos"],
+  caution="Las verrugas y manchas se valoran siempre antes en el diagnóstico. Si alguna cambia de forma, tamaño o color, te recomendaremos que la vea antes un médico.",
+  faqs=[
+   ("¿Qué zona del ojo tratáis?", "El párpado entero, dependiendo de cada caso. Lo valoramos en tu diagnóstico."),
+   ("¿Cuánto cuesta quitar verrugas?", "120 € la sesión de 30 minutos, en la que quitamos todas las que se puedan en ese tiempo. Si solo es una verruga pequeña, 10 €."),
+   ("¿Cuántas sesiones necesito?", "Depende de cada caso. Si hace falta, se puede hacer otra sesión a los 3 meses."),
+   ("¿Cuánto dura la recuperación?", "Entre 7 y 10 días, según la persona. Salen unas pequeñas costritas que se caen solas.")],
+  related=["hifu", "ipl", "dermapen"]),
 
  dict(
   slug="ipl", name="IPL", accent="luz pulsada facial", cat="Facial", img="ipl.jpg",
@@ -513,7 +559,7 @@ SERVICES = [
 BY_SLUG = {s["slug"]: s for s in SERVICES}
 
 MENU_GROUPS = [
- ("Facial y rejuvenecimiento", ["kinesiolifting-facial", "masaje-bruxismo", "ipl", "dermapen", "radiofrecuencia-fraccionada", "biopen-ems"]),
+ ("Facial y rejuvenecimiento", ["kinesiolifting-facial", "masaje-bruxismo", "plasma-pen", "ipl", "dermapen", "radiofrecuencia-fraccionada", "biopen-ems"]),
  ("Facial y corporal", ["hifu", "diatermia", "electroporacion"]),
  ("Limpiezas", ["limpieza-saori", "limpieza-zensy", "punta-de-diamante"]),
  ("Depilación", ["depilacion-ipl"]),

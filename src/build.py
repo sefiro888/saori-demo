@@ -26,7 +26,7 @@ DIAG = wa("Hola, quiero pedir mi diagnóstico facial")
 def ticker_items():
     items = ["✦ Diagnóstico de tu piel: 20 € · gratis con tu limpieza facial", "★ 5,0 en Google · 75 opiniones",
              "✦ Edición limitada: Protocolo Dermapen Total Face &amp; Lips", "✦ Depilación IPL desde 10 €",
-             "✦ C/ Diego de Almagro 15, local · Huelva", "✦ HIFU · Diatermia · Radiofrecuencia fraccionada", "☎ 654 76 73 32"]
+             "✦ C/ Diego de Almagro 15, local · Huelva", "✦ Novedad en enero: HIFU 25D 360° con radiofrecuencia y EMS", "☎ 654 76 73 32"]
     return "".join(f"<span>{i}</span>" for i in items * 2)
 
 def header(prefix="", dark=False):

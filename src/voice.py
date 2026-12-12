@@ -7,7 +7,7 @@ V = {
   tagline="Un lifting sin cirugía ni incisiones, pensado para que te mires al espejo y te guste lo que ves. Ultrasonido que tensa tu piel desde las capas más profundas.",
   intro=["El HIFU es nuestro Elixir de Firmeza: ultrasonido focalizado de alta intensidad que trabaja donde ningún cosmético llega, sin cirugía y sin incisiones.",
          "La energía se concentra en las capas profundas y despierta la producción de colágeno y elastina. Tu piel se va tensando poco a poco, y el cambio se nota de forma natural: más firmeza, más definición y más luz."],
-  body_text="El HIFU no es solo cosa de la cara. En Saori también lo usamos para mimar el cuerpo cuando la piel pide un empujón de firmeza.",
+  body_text="Y en enero llega una novedad: el HIFU 25D 360°, con radiofrecuencia y corrientes EMS incorporadas para trabajar todavía mejor el colágeno y la flacidez.",
   steps=[("Te escuchamos", "Empezamos con tu diagnóstico: miramos tu piel, tus zonas y qué es lo que quieres mejorar."),
          ("Preparamos tu piel", "Limpiamos la zona y aplicamos el gel que permite al ultrasonido hacer su trabajo."),
          ("Lifting profundo", "Aplicamos el cabezal con precisión en cada zona, trabajando las capas profundas."),
