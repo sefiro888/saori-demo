@@ -238,6 +238,11 @@ def service_page(sv):
     </div>{('<div class="wrap">'+calc+'</div>') if calc else ''}</section>'''
     body += packs
     body += results_section(sv["slug"])
+    for vf, vt, vx in sv.get("videos", []):
+        body += f'''<section class="sec" id="en-video"><div class="wrap"><div class="centro-vid vid-sec reveal">
+      <video src="assets/videos/{vf}.mp4" poster="assets/videos/{vf}.jpg" autoplay muted loop playsinline preload="metadata" aria-label="{E(vt)}"></video>
+      <div><p class="eyebrow">En vídeo</p><h3>{E(vt)}</h3><p>{E(vx)}</p><a class="btn btn-gold" href="{msg}" target="_blank" rel="noopener">Pedir cita</a></div>
+    </div></div></section>'''
     return f'''{head(f"{sv['name']} en Huelva · Estética Avanzada Saori", sv["tagline"], slug=s + '.html')}
 <body class="page-service">
 {header(dark=True)}
@@ -262,7 +267,7 @@ def service_page(sv):
 </section>
 <div class="factbar"><div class="wrap facts">{facts}</div></div>
 <nav class="subnav" id="subnav" aria-label="En esta página"><div class="wrap">
-  <a href="#que-es">Qué es</a><a href="#beneficios">Beneficios</a>{('<a href="#cuerpo">'+E(sv.get("focus_nav", "Cuerpo"))+'</a>' if sv.get("focus") else '')}<a href="#especial">Detalle</a><a href="#proceso">Proceso</a><a href="#ideal">Ideal para</a><a href="#cuidados">Cuidados</a>{('<a href="#reels">Vídeos</a>' if R.BY_SERVICE.get(s) else '')}<a href="#faq">Preguntas</a>
+  <a href="#que-es">Qué es</a><a href="#beneficios">Beneficios</a>{('<a href="#cuerpo">'+E(sv.get("focus_nav", "Cuerpo"))+'</a>' if sv.get("focus") else '')}<a href="#especial">Detalle</a>{('<a href="#en-video">En vídeo</a>' if sv.get("videos") else '')}<a href="#proceso">Proceso</a><a href="#ideal">Ideal para</a><a href="#cuidados">Cuidados</a>{('<a href="#reels">Vídeos</a>' if R.BY_SERVICE.get(s) else '')}<a href="#faq">Preguntas</a>
 </div></nav>
 
 <section class="sec" id="que-es"><div class="wrap two">

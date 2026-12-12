@@ -14,12 +14,18 @@ SERVICES = [
    "La energía se concentra en capas profundas de la piel y del tejido de soporte, donde estimula la producción de colágeno y elastina. El resultado es un efecto lifting que se va notando de forma progresiva: piel más firme, definida y luminosa."],
   facts=[("Zonas", "Rostro, cuello y cuerpo"), ("Tecnología", "Ultrasonido focalizado"), ("Cirugía", "No necesaria"), ("Resultado", "Progresivo y natural")],
   benefits=[
-   ("Efecto lifting", "Tensa la piel desde las capas profundas, sin tocar la superficie."),
-   ("Óvalo definido", "Mejora la flacidez en óvalo facial, mejillas y mandíbula."),
-   ("Reduce la papada", "Trabaja el contorno de la zona submentoniana."),
-   ("Arrugas y líneas", "Atenúa arrugas y líneas de expresión."),
-   ("Colágeno profundo", "Estimula colágeno y elastina, no solo en superficie."),
-   ("Textura y elasticidad", "Piel más firme, luminosa y con mejor textura.")],
+   ("Efecto lifting estructural", "Tensa y eleva los tejidos profundos, redefiniendo el óvalo facial y levantando pómulos, cejas y párpados caídos."),
+   ("Reducción de la papada y doble mentón", "Al trabajar a mayor profundidad, compacta el tejido graso de la zona y tensa la piel del cuello."),
+   ("Regeneración intensa de colágeno y elastina", "Los puntos de calor provocan una retracción inmediata de las fibras y disparan una producción nueva de colágeno que mejora progresivamente durante los 2 o 3 meses posteriores a la sesión."),
+   ("Atenuación de arrugas y surcos", "Alisa líneas de expresión en frente, contorno de ojos (patas de gallo), código de barras y surco nasogeniano."),
+   ("Mejora de la textura y cierre del poro", "Unifica la superficie de la piel, aporta firmeza a pieles finas y afina el poro dilatado.")],
+  focus_nav="Cuerpo", focus_eyebrow="Beneficios del HIFU corporal", focus_title="También en el cuerpo", focus_accent="remodela y reafirma",
+  focus_text="En el cuerpo trabajamos a mayor profundidad para actuar sobre la grasa localizada y retraer la piel flácida.",
+  focus=[
+   ("Eliminación de grasa localizada", "El calor focalizado actúa sobre las células grasas en zonas rebeldes como abdomen, flancos, cartucheras, cara interna de muslos, brazos o zona subglútea. El organismo elimina esa grasa de forma natural en las semanas siguientes."),
+   ("Remodelación del contorno corporal", "Permite reducir centímetros y esculpir la silueta sin necesidad de incisiones ni tiempos de baja."),
+   ("Reafirmación profunda", "Al generar calor controlado en la dermis profunda y el tejido conectivo, tensa la piel descolgada (muy útil tras pérdidas de peso o embarazos), evitando que quede vacía tras reducir volumen."),
+   ("Mejora visible de la celulitis", "Ayuda a romper los septos fibrosos que tiran de la piel hacia abajo y mejora la estructura del tejido, alisando la piel de naranja.")],
   body_title="HIFU corporal: flacidez localizada",
   body_text="Además del rostro, el HIFU es perfecto para tratar la flacidez localizada en el cuerpo.",
   body_points=["Reafirma la piel en zonas con descolgamiento", "Mejora el aspecto de la piel tras una pérdida de peso", "Ayuda a redefinir contornos corporales", "Estimula colágeno profundo, no solo superficial"],
@@ -55,12 +61,19 @@ SERVICES = [
    "En el rostro activa la regeneración de la piel y la rejuvenece de forma progresiva. En el cuerpo es un tratamiento profundo ideal para mejorar la salud del tejido, y potencia los resultados de otros tratamientos."],
   facts=[("Zonas", "Rostro y cuerpo"), ("Tecnología", "Calor profundo"), ("Tipo", "No invasivo"), ("Complemento", "Potencia otros tratamientos")],
   benefits=[
-   ("Colágeno y elastina", "Estimula su producción para una piel más joven."),
-   ("Firmeza y luminosidad", "Mejora la firmeza, la luminosidad y la elasticidad."),
-   ("Circulación y drenaje", "Activa la circulación sanguínea y linfática."),
-   ("Desinflama y oxigena", "Ayuda a desinflamar y oxigenar los tejidos."),
-   ("Textura de la piel", "Mejora la textura y la elasticidad cutánea."),
-   ("Rostro revitalizado", "Un rostro más revitalizado y definido.")],
+   ("Efecto lifting y firmeza", "Estimula la síntesis de nuevo colágeno y elastina (neocolagénesis) y provoca la contracción inmediata de las fibras existentes, redefiniendo el óvalo facial y elevando pómulos y párpados."),
+   ("Reducción de arrugas y líneas de expresión", "Al redensificar la dermis desde las capas profundas, atenúa tanto las arrugas finas como los surcos más marcados (como el nasogeniano)."),
+   ("Luminosidad y oxigenación", "Aumenta la microcirculación, aportando nutrientes y oxígeno a las células: una piel más jugosa, uniforme y con efecto buena cara inmediato."),
+   ("Drenaje de bolsas y ojeras", "Mejora el retorno venoso y linfático en el contorno de ojos, ayudando a descongestionar las bolsas de retención y aclarar las ojeras vasculares."),
+   ("Recuperación de la piel", "Acelera la regeneración de marcas de acné o cicatrices recientes gracias a su capacidad bioestimulante.")],
+  focus_nav="Cuerpo", focus_eyebrow="Beneficios de la diatermia corporal", focus_title="También en el cuerpo", focus_accent="de la piel al músculo",
+  focus_text="En el cuerpo trabaja tanto la piel como los planos más profundos: tejido adiposo, músculo y fascia.",
+  focus=[
+   ("Reafirmación intensa", "Ideal para tratar la flacidez en zonas complejas como la cara interna de los muslos, brazos, abdomen (especialmente postparto) o glúteos."),
+   ("Mejora de la celulitis en todos sus grados", "El aumento de temperatura profunda ayuda a ablandar los nódulos fibrosos de la celulitis compacta, mejora el intercambio celular y reduce la piel de naranja."),
+   ("Reducción de grasa localizada", "Acelera el metabolismo de las células grasas, favoreciendo la liberación de grasa para que el cuerpo la elimine de forma natural."),
+   ("Potente efecto drenante y antiedema", "Activa el sistema linfático: muy eficaz contra la retención de líquidos, la pesadez de piernas y la inflamación tras una cirugía (como una liposucción)."),
+   ("Alivio muscular y mejora de cicatrices", "A nivel más profundo, relaja contracturas, mejora la elasticidad de los tejidos y suaviza cicatrices o estrías recientes.")],
   body_title="Beneficios en el lipedema",
   body_text="En casos de lipedema, la diatermia actúa como tratamiento complementario, aportando bienestar y alivio.",
   body_points=["Favorece el drenaje linfático", "Mejora la circulación alterada", "Ayuda a reducir inflamación, dolor y pesadez", "Relaja el tejido y mejora la calidad de la piel"],
@@ -220,6 +233,7 @@ SERVICES = [
    ("¿Se puede aplicar en labios?", "Sí, existe un protocolo específico: Dermapen Total Face & Lips."),
    ("¿Cuándo veo resultados?", "La piel se va renovando de forma progresiva; el efecto se consolida con la constancia."),
    ("¿Cuántas sesiones necesito?", "Depende de tu objetivo; lo definimos en tu diagnóstico facial.")],
+  videos=[("dermapen-dispositivo", "Material de un solo uso en cada sesión", "Preparamos el dermapen delante de ti con un cartucho nuevo, siempre con guantes y la máxima higiene.")],
   related=["ipl", "radiofrecuencia-fraccionada", "electroporacion"]),
 
  dict(
@@ -260,31 +274,38 @@ SERVICES = [
    ("¿Reduce los poros?", "Ayuda a reducir el poro y a suavizar irregularidades."),
    ("¿Es doloroso?", "Se percibe calor y leve molestia, que adaptamos a tu sensibilidad."),
    ("¿Se combina con otros tratamientos?", "Sí. Lo ajustamos en tu diagnóstico para sacar el máximo partido.")],
+  videos=[("radiofrecuencia-sesion", "Así es una sesión de radiofrecuencia fraccionada", "Microagujas que llevan la radiofrecuencia al interior de la piel para regenerarla desde dentro, y un cierre con cosmética y masaje para calmarla.")],
   related=["dermapen", "electroporacion", "hifu"]),
 
  dict(
-  slug="electroporacion", name="Electroporación", accent="sin agujas", cat="Facial", img="electroporacion.jpg",
+  slug="electroporacion", name="Electroporación", accent="sin agujas", cat="Facial y corporal", img="electroporacion.jpg",
   eyebrow="Hidratación profunda",
   tagline="Impulsos eléctricos que facilitan la penetración profunda de activos en la piel, sin agujas. Hidratación intensa y piel jugosa.",
-  chips=["Sin agujas", "No invasivo", "Hidratación intensa"],
+  chips=["Sin agujas", "Rostro y cuerpo", "Hidratación intensa"],
   intro=[
    "La electroporación es un tratamiento no invasivo que utiliza impulsos eléctricos para facilitar la penetración profunda de activos en la piel sin agujas.",
    "Ayuda a hidratar intensamente, mejorar la luminosidad, la elasticidad y la firmeza, potenciando los resultados de otros tratamientos y dejando la piel más jugosa, revitalizada y uniforme."],
-  facts=[("Zona", "Rostro y cuello"), ("Tipo", "No invasivo"), ("Agujas", "Ninguna"), ("Efecto", "Hidratación y luminosidad")],
+  facts=[("Zona", "Rostro y cuerpo"), ("Tipo", "No invasivo"), ("Agujas", "Ninguna"), ("Efecto", "Activos en profundidad")],
   benefits=[
    ("Hidratación intensa", "Penetración profunda de activos hidratantes."),
    ("Luminosidad", "Piel con más brillo y vitalidad."),
    ("Elasticidad", "Mejora la elasticidad de la piel."),
-   ("Firmeza", "Aporta firmeza y tono."),
+   ("Efecto antiedad", "Estimula la producción de colágeno para reducir arrugas y flacidez."),
    ("Potencia otros tratamientos", "Maximiza resultados de tu protocolo."),
    ("Piel jugosa", "Revitalizada, uniforme y confortable.")],
+  focus_nav="Cuerpo", focus_eyebrow="Electroporación corporal", focus_title="También en el cuerpo", focus_accent="sin agujas",
+  focus_text="Esta técnica permite que los principios activos penetren profundamente en la piel sin necesidad de agujas, también en el cuerpo.",
+  focus=[
+   ("Reducción de grasa", "Facilita la eliminación de adiposidades localizadas y celulitis."),
+   ("Acción drenante", "Favorece la recuperación de edemas, hematomas e inflamaciones."),
+   ("Efecto antiedad", "Estimula la producción de colágeno para reducir la flacidez de la piel.")],
   body_title="Activos a medida de tu piel",
   body_text="Elegimos los principios activos según tu diagnóstico: hidratación, luminosidad, firmeza o calma.",
   body_points=["Ampollas y activos personalizados", "Sin agujas ni molestias", "Ideal como cierre de otros tratamientos", "Piel inmediata más luminosa"],
   steps=[
    ("Diagnóstico", "Elegimos los activos según tu piel."),
    ("Limpieza", "Preparamos la piel para recibir los activos."),
-   ("Electroporación", "Aplicamos los impulsos con el cabezal y los activos."),
+   ("Electroporación", "Aplicamos los impulsos con el cabezal y los activos en el rostro o el cuerpo."),
    ("Sellado", "Cerramos con mascarilla calmante y protección.")],
   ideal=["Piel deshidratada o apagada", "Falta de luminosidad", "Antes de un evento", "Complemento de IPL, dermapen o HIFU", "Pieles sensibles que evitan agujas"],
   before=["Acude sin maquillaje", "Informa de alergias a activos o cosméticos"],
@@ -366,6 +387,7 @@ SERVICES = [
    ("¿Duele?", "No, son maniobras suaves y relajantes."),
    ("¿Puedo combinarla con otros tratamientos?", "Es la base perfecta para cualquier protocolo."),
    ("¿Incluye el diagnóstico?", "Sí. Con tu limpieza facial el diagnóstico de tu piel es gratis; por separado cuesta 20 €.")],
+  videos=[("limpieza-poros", "Poros más limpios en una sesión", "Mira el antes y el después de cerca: menos impurezas, poros despejados y una piel con más luz.")],
   related=["limpieza-zensy", "punta-de-diamante", "electroporacion"]),
 
  dict(
@@ -483,8 +505,8 @@ SERVICES = [
 BY_SLUG = {s["slug"]: s for s in SERVICES}
 
 MENU_GROUPS = [
- ("Facial y rejuvenecimiento", ["kinesiolifting-facial", "masaje-bruxismo", "ipl", "dermapen", "radiofrecuencia-fraccionada", "electroporacion", "biopen-ems"]),
- ("Facial y corporal", ["hifu", "diatermia"]),
+ ("Facial y rejuvenecimiento", ["kinesiolifting-facial", "masaje-bruxismo", "ipl", "dermapen", "radiofrecuencia-fraccionada", "biopen-ems"]),
+ ("Facial y corporal", ["hifu", "diatermia", "electroporacion"]),
  ("Limpiezas", ["limpieza-saori", "limpieza-zensy", "punta-de-diamante"]),
  ("Depilación", ["depilacion-ipl"]),
 ]

@@ -16,6 +16,11 @@ RESULTS = {
             ("abdomen4", "Abdomen", "HIFU abdominal: piel más tensa y contorno más marcado.", "50% 50%"),
             ("perfil", "Perfil", "HIFU en el perfil: línea de la mandíbula más definida.", "30% 50%"),
             ("cuello2", "Papada y cuello", "HIFU en papada y cuello: efecto lifting y piel más firme.", "50% 40%"),
+            ("papada", "Papada de perfil", "Óvalo más definido y cuello más firme.", "40% 50%"),
+            ("abdomen6", "Abdomen con flacidez", "Piel más tensa y firme.", "50% 50%"),
+            ("abdomen7", "Abdomen", "Menos flacidez y contorno más definido.", "50% 50%"),
+            ("abdomen5", "Abdomen", "Piel más lisa, tensa y uniforme.", "50% 50%"),
+            ("ojos", "Contorno de ojos", "Bolsas y arrugas más suaves, mirada más descansada.", "50% 50%", "16/9"),
         ],
     },
     "radiofrecuencia-fraccionada": {

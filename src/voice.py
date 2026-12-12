@@ -61,7 +61,8 @@ V = {
  "electroporacion": dict(
   tagline="Hidratación profunda sin agujas. Impulsos eléctricos que llevan los activos adonde tu piel los necesita para dejarla jugosa y luminosa.",
   intro=["La electroporación es un tratamiento no invasivo que utiliza impulsos eléctricos para que los activos penetren en profundidad, sin agujas.",
-         "Ayuda a hidratar intensamente y mejora la luminosidad, la elasticidad y la firmeza. Además potencia otros tratamientos y deja la piel jugosa, revitalizada y uniforme."],
+         "Ayuda a hidratar intensamente y mejora la luminosidad, la elasticidad y la firmeza. Además potencia otros tratamientos y deja la piel jugosa, revitalizada y uniforme.",
+         "En el cuerpo ayuda a reducir grasa localizada y celulitis, y favorece el drenaje de edemas e inflamaciones."],
   body_text="Cada piel necesita su plan a medida, también en los activos. Los elegimos según tu diagnóstico: hidratación, luminosidad, firmeza o calma.",
   steps=[("Te escuchamos", "Valoramos tu piel y elegimos los activos que mejor le sientan."),
          ("Preparamos tu piel", "Limpiamos para que reciba bien los activos."),
