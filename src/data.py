@@ -384,6 +384,7 @@ SERVICES = [
   after=["Hidratación y protección solar", "Evita maquillaje pesado las primeras horas"],
   caution="Informa de acné inflamatorio, rosácea o tratamientos recientes para adaptar las maniobras.",
   faqs=[
+   ("¿Puedo añadir la punta de diamante?", "Sí, como suplemento de tu limpieza por 15 € más: deja la piel suave, pulida y con el poro más fino."),
    ("¿Cada cuánto conviene hacerla?", "Lo recomendamos según tu tipo de piel; en el diagnóstico te damos una pauta personalizada."),
    ("¿Es apta para piel sensible?", "Sí, adaptamos las maniobras y los productos a tu sensibilidad."),
    ("¿Duele?", "No, son maniobras suaves y relajantes."),
@@ -423,6 +424,7 @@ SERVICES = [
   after=["Hidratación suave", "Protección solar", "Evita exfoliar unos días"],
   caution="Se adapta en caso de acné inflamatorio, rosácea u otras condiciones. Lo valoramos en el diagnóstico.",
   faqs=[
+   ("¿Puedo añadir la punta de diamante?", "Sí, como suplemento de tu limpieza por 15 € más: deja la piel suave, pulida y con el poro más fino."),
    ("¿Qué hace el ultrasonido?", "Vibra a alta frecuencia y ayuda a eliminar impurezas y sebo de los poros."),
    ("¿Duele?", "No, la sensación es de calma y frescura."),
    ("¿Se combina con la limpieza Saori?", "Sí, podemos integrarla en tu protocolo."),
@@ -434,11 +436,11 @@ SERVICES = [
   slug="punta-de-diamante", name="Punta de diamante", accent="piel nueva al instante", cat="Limpieza", img="punta-diamante.jpg",
   eyebrow="Efecto piel nueva",
   tagline="Efecto piel nueva al instante: tacto seda inmediato, mejora visible del poro y potencia x2 los resultados del tratamiento.",
-  chips=["Tacto seda", "Mejora el poro", "Potencia x2"],
+  chips=["Tacto seda", "Mejora el poro", "+15 € en tu limpieza"],
   intro=[
    "El despertar de la piel: efecto piel nueva al instante con un tacto seda inmediato. La piel queda suave, fina y pulida.",
    "Mejora visiblemente el poro y potencia x2 los resultados del tratamiento que realicemos a continuación."],
-  facts=[("Zona", "Rostro y cuello"), ("Técnica", "Punta de diamante"), ("Efecto", "Piel suave y pulida"), ("Extra", "Potencia x2 tratamientos")],
+  facts=[("Zona", "Rostro y cuello"), ("Precio", "Suplemento de 15 €"), ("Se añade a", "Tu limpieza facial"), ("Efecto", "Piel suave y pulida")],
   benefits=[
    ("Tacto seda", "Efecto inmediato al tacto."),
    ("Piel pulida", "Suave, fina y pulida."),
@@ -459,6 +461,7 @@ SERVICES = [
   after=["Hidratación y protección solar", "Evita exfoliar durante unos días"],
   caution="No se aplica en piel con lesiones activas, rosácea intensa u otras circunstancias. Lo valoramos en el diagnóstico.",
   faqs=[
+   ("¿Cuánto cuesta?", "Es un suplemento de tu limpieza facial: la añadimos por 15 € más."),
    ("¿Qué consigo?", "Piel suave, fina y pulida, con mejora visible del poro."),
    ("¿Se nota al momento?", "Sí, el tacto seda es inmediato."),
    ("¿Potencia otros tratamientos?", "Sí, potencia x2 los resultados."),
@@ -498,9 +501,11 @@ SERVICES = [
    ("¿Cuántas sesiones necesito?", "Los resultados llegan tras varias sesiones y dependen de cada persona."),
    ("¿Duele?", "Se percibe un calor o un leve pinchazo, que suele ser muy tolerable."),
    ("¿Qué precios tienen las zonas?", "Desde 10 € (mejillas, perianal) hasta 49 € (pecho, espalda, piernas completas). Calcúlalo arriba.")],
-  packs=dict(eyebrow="Ahorra con el pack", title="Pack", accent="piernas, ingles y axilas",
+  packs=dict(eyebrow="Ahorra con los packs", title="Packs", accent="de depilación",
    text="Si quieres depilar varias zonas a la vez, el pack te sale más a cuenta que por separado.",
-   items=[("Pack", "Piernas completas + ingles completas + axilas", "Las tres zonas en la misma sesión", "Desde 75 €")]),
+   items=[("Pack completo", "Piernas completas + axilas + ingles completas + perianal", "Cuatro zonas en la misma sesión", "70 €"),
+          ("Pack medias piernas", "Medias piernas + axilas + ingles completas + perianal", "Cuatro zonas en la misma sesión", "60 €"),
+          ("Pack ingles y axilas", "Ingles completas + axilas", "Dos zonas en la misma sesión", "55 €")]),
   related=["ipl", "limpieza-saori", "diatermia"],
   calculator=True),
 ]
