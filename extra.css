@@ -151,3 +151,10 @@ html.has-splash .home:not(.entered) .hero-text>*{opacity:0;transform:translateY(
 .centro-vid h3{font-size:2.2rem;margin:6px 0 10px}
 @media(max-width:760px){.centro-vid{grid-template-columns:1fr;gap:22px;margin-top:46px;justify-items:center;text-align:center}.centro-vid video{max-width:300px}}
 .vid-sec{margin-top:0}
+.diag-grid{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:34px;align-items:center}
+.diag-photo{margin:0}
+.diag-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:28px;box-shadow:var(--shadow);display:block}
+.diag-photo figcaption{margin-top:12px;font-size:.88rem;color:var(--muted);text-align:center}
+.bens.two-x{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.diag-grid{grid-template-columns:1fr}.diag-photo{max-width:380px;margin:0 auto}}
+@media(max-width:640px){.bens.two-x{grid-template-columns:1fr}}
