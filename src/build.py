@@ -106,6 +106,7 @@ def footer(prefix=""):
 <script src="{prefix}app.js"></script>
 <script src="{prefix}premium.js"></script>
 <script src="{prefix}viewer.js"></script>
+<script src="{prefix}fit.js" defer></script>
 <script src="{prefix}wa.js" defer></script>'''
 
 def head(title, desc, prefix="", slug=""):
