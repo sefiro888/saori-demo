@@ -216,7 +216,7 @@ SERVICES = [
   related=["hifu", "ipl", "dermapen"]),
 
  dict(
-  slug="tratamientos-faciales", name="Tratamientos faciales", accent="manchas, sensibilidad e hidratación", cat="Facial", img="electroporacion.jpg",
+  slug="tratamientos-faciales", name="Tratamientos faciales", accent="manchas, sensibilidad e hidratación", cat="Facial", img="tratamientos-faciales.jpg",
   eyebrow="Faciales a medida",
   tagline="Tratamientos faciales en cabina para cada necesidad de tu piel: manchas y melasma, luminosidad, pieles sensibles e hidratación profunda.",
   chips=["Manchas y melasma", "Pieles sensibles", "Hidratación"],
