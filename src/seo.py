@@ -34,7 +34,7 @@ NEGOCIO = {
 }
 
 def paginas():
-    return sorted(f for f in glob.glob("*.html") if f != "404.html")
+    return sorted(f for f in glob.glob("*.html") if f != "404.html" and not f.startswith("google"))
 
 def url(f): return SITE if f == "index.html" else SITE + f
 
