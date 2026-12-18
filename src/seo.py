@@ -96,7 +96,9 @@ def estado(abrir):
     if abrir:
         wr("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n")
     else:
-        wr("robots.txt", "User-agent: *\nDisallow: /\n")
+        # NUNCA Disallow: Google guarda el robots.txt ~24 h y, si lo ve bloqueado, tarda en reabrir.
+        # El cierre se hace solo con noindex (Google debe poder leerlo) y sin sitemap.
+        wr("robots.txt", "User-agent: *\nAllow: /\n")
     b = rd("src/build.py")
     b = re.sub(r"^INDEXAR = (True|False)", f"INDEXAR = {abrir}", b, flags=re.M)
     wr("src/build.py", b)
