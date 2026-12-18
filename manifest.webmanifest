@@ -1,0 +1,21 @@
+{
+ "name": "Centro de Estética Avanzada Saori",
+ "short_name": "Saori",
+ "lang": "es",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#1b0b22",
+ "theme_color": "#1b0b22",
+ "icons": [
+  {
+   "src": "assets/favicon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/favicon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

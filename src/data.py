@@ -176,7 +176,7 @@ SERVICES = [
  dict(
   slug="plasma-pen", name="Plasma Pen", accent="párpados, manchas y verrugas", cat="Facial", img="dermapen.jpg",
   eyebrow="Precisión sin cirugía",
-  tagline="Un bolígrafo de plasma que, sin llegar a tocar la piel, aplica un calor muy preciso: tensa el párpado, renueva el colágeno y elimina manchas y pequeñas verrugas.",
+  tagline="Plasma Pen en Huelva: calor muy preciso, sin cirugía, para tensar el párpado, renovar el colágeno y eliminar manchas y pequeñas verrugas.",
   chips=["Sin cirugía", "Párpados", "Manchas y verrugas"],
   intro=[
    "El Plasma Pen es un dispositivo con forma de bolígrafo que genera un pequeño arco de plasma. Sin llegar a tocar la piel, aplica un calor muy preciso y controlado en el punto exacto que queremos tratar.",

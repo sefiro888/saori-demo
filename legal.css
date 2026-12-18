@@ -1,0 +1,24 @@
+/* Páginas legales */
+.legal-hero{position:relative;padding:150px 0 54px;background:radial-gradient(900px 500px at 85% 0%,rgba(214,69,127,.32),transparent 60%),linear-gradient(180deg,#1b0a24,#2c0f3c);color:#fff}
+.legal-hero .wrap{max-width:860px}
+.legal-hero nav{font:600 .8rem Montserrat,system-ui,sans-serif;letter-spacing:.08em;color:#e9c46a;margin-bottom:14px}
+.legal-hero nav a{color:#f1d9e8;text-decoration:none}.legal-hero nav a:hover{text-decoration:underline}
+.legal-hero h1{font:600 clamp(2.2rem,5vw,3.4rem)/1.1 'Cormorant Garamond',serif;margin:0 0 10px}
+.legal-hero p{margin:0;color:#e9d3e4;font:500 .95rem Montserrat,system-ui,sans-serif}
+.legal{background:#fffafb;padding:52px 0 90px;color:#33253d}
+.legal .wrap{max-width:860px}
+.legal h2{font:600 1.7rem/1.2 'Cormorant Garamond',serif;color:#2c0c3a;margin:2.2rem 0 .6rem;padding-top:.4rem;border-top:1px solid #efdfe8}
+.legal h2:first-of-type{border-top:0;margin-top:0}
+.legal h3{font:700 1rem Montserrat,system-ui,sans-serif;color:#7a2f93;margin:1.4rem 0 .3rem}
+.legal p,.legal li{font:500 .97rem/1.75 Montserrat,system-ui,sans-serif;color:#45344f}
+.legal ul{padding-left:1.2rem}.legal li{margin:.3rem 0}
+.legal a{color:#7a2f93;font-weight:600;text-underline-offset:3px}
+.legal .tbl{overflow-x:auto;margin:1rem 0;border:1px solid #eadbe4;border-radius:16px;background:#fff}
+.legal table{border-collapse:collapse;width:100%;min-width:620px;font:500 .88rem/1.5 Montserrat,system-ui,sans-serif}
+.legal th{background:#f6ecf2;color:#2c0c3a;text-align:left;padding:12px 14px;font-weight:700}
+.legal td{padding:12px 14px;border-top:1px solid #f0e4ec;vertical-align:top}
+.legal .datos{background:#fff;border:1px solid #eadbe4;border-left:4px solid #c8962e;border-radius:14px;padding:18px 22px;margin:1rem 0}
+.legal .datos p{margin:.2rem 0}
+.legal .nota{background:#f8f0fa;border-radius:14px;padding:14px 18px;font-size:.9rem}
+.legal button.ck-open{background:linear-gradient(135deg,#8a3aa6,#c13a7c);color:#fff;border:0;border-radius:999px;padding:12px 24px;font:700 .85rem Montserrat,system-ui,sans-serif;cursor:pointer;margin:.4rem 0}
+mark.pend{background:#ffe08a;color:#5a3b00;padding:1px 6px;border-radius:6px;font-weight:700}
