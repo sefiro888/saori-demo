@@ -40,7 +40,7 @@ def header(prefix="", dark=False):
             n += 1
             links += (f'<a class="mlink" style="--d:{n}" href="{prefix}{s}.html"><img src="{prefix}assets/{sv["img"]}" alt="" loading="lazy">'
                       f'<span><b>{E(sv["name"])}</b><small>{E(sv["accent"])}</small></span></a>')
-        cols += f'<div class="mcol"><h4>{E(title)}</h4>{links}</div>'
+        cols += f'<div class="mcol"><p class="mh">{E(title)}</p>{links}</div>'
     mega = f'''<div class="mega" role="menu"><div class="mega-in">
       <div class="mcols">{cols}</div>
       <a class="mfeat" href="{DIAG}" target="_blank" rel="noopener">
@@ -90,14 +90,14 @@ def header(prefix="", dark=False):
 def footer(prefix=""):
     cols = ""
     for title, slugs in MENU_GROUPS:
-        cols += f'<div><h4>{E(title)}</h4>' + "".join(f'<a href="{prefix}{s}.html">{E(BY_SLUG[s]["name"])}</a>' for s in slugs) + '</div>'
+        cols += f'<div><h3>{E(title)}</h3>' + "".join(f'<a href="{prefix}{s}.html">{E(BY_SLUG[s]["name"])}</a>' for s in slugs) + '</div>'
     return f'''<footer class="footer">
   <div class="foot-in">
     <div class="foot-brand"><img src="{prefix}assets/logo-light.png" alt="Saori Experiencias">
       <p>En Centro de Estética Avanzada Saori te ayudamos a cuidar tu piel. Lo último en tratamientos faciales con las últimas tecnologías.</p>
       <div class="foot-soc"><a href="https://www.instagram.com/esteticasaori/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@esteticarocioguti" target="_blank" rel="noopener">TikTok</a><a href="https://www.facebook.com/esteticasaorihuelva" target="_blank" rel="noopener">Facebook</a></div></div>
     {cols}
-    <div><h4>Visítanos</h4><p>C/ Diego de Almagro, 15 · local<br>21002 Huelva</p><p><a href="tel:+34654767332">654 76 73 32</a></p>
+    <div><h3>Visítanos</h3><p>C/ Diego de Almagro, 15 · local<br>21002 Huelva</p><p><a href="tel:+34654767332">654 76 73 32</a></p>
       <p class="foot-h">Lun y Mié 9–14 · 16–19<br>Mar, Jue y Vie 9–14:30<br>Sáb y Dom cerrado</p></div>
   </div>
   <small>© <span id="yr"></span> Estética Avanzada Saori · Huelva</small>

@@ -28,7 +28,7 @@ body{animation:pagein .7s ease both}
 .mega-in{display:grid;grid-template-columns:1fr 300px;gap:22px;padding:26px;border-radius:30px;background:rgba(255,252,253,.97);backdrop-filter:blur(24px);box-shadow:0 40px 80px -30px rgba(80,20,70,.55),0 0 0 1px rgba(200,150,46,.25);position:relative;overflow:hidden}
 .mega-in::before{content:"";position:absolute;width:340px;height:340px;right:-120px;top:-140px;background:radial-gradient(circle,rgba(233,196,106,.35),transparent 70%);pointer-events:none}
 .mcols{display:grid;grid-template-columns:1fr 1fr;gap:8px 26px;align-content:start}
-.mcol h4{font:700 .66rem 'Montserrat';letter-spacing:.22em;text-transform:uppercase;color:var(--violet);margin:6px 0 8px 10px}
+.mcol h4,.mcol .mh{font:700 .66rem 'Montserrat';letter-spacing:.22em;text-transform:uppercase;color:var(--violet);margin:6px 0 8px 10px}
 .mlink{display:flex;align-items:center;gap:12px;padding:8px 10px;border-radius:16px;opacity:0;transform:translateY(10px);transition:background .3s,box-shadow .3s}
 .has-mega.open .mlink{opacity:1;transform:none;transition:opacity .4s calc(var(--d,0)*45ms + .1s),transform .5s calc(var(--d,0)*45ms + .1s),background .3s,box-shadow .3s}
 .mlink img{width:46px;height:46px;border-radius:14px;object-fit:cover;box-shadow:0 8px 16px -8px rgba(120,40,100,.6);transition:transform .4s}
@@ -185,7 +185,7 @@ body.noscroll{overflow:hidden}
 .footer{background:radial-gradient(circle at 80% 0,#4a1d5e,#22102e 70%);color:#f3d9e6;padding:70px 24px 30px;text-align:left}
 .foot-in{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1fr;gap:34px}
 .footer img{height:72px;margin:0 0 14px;filter:drop-shadow(0 0 14px rgba(233,196,106,.5))}
-.footer h4{font:700 .7rem 'Montserrat';letter-spacing:.2em;text-transform:uppercase;color:var(--gold2);margin-bottom:14px}
+.footer h4,.footer h3{font:700 .7rem 'Montserrat';letter-spacing:.2em;text-transform:uppercase;color:var(--gold2);margin-bottom:14px}
 .footer a{display:block;font-size:.88rem;padding:4px 0;opacity:.85;transition:.25s}
 .footer a:hover{opacity:1;color:var(--gold2);transform:translateX(4px)}
 .footer p{font-size:.88rem;margin-bottom:10px;opacity:.85}
