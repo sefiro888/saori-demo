@@ -8,7 +8,7 @@ FECHA = "18 de diciembre de 2026"
 
 # ===== DATOS DE LA TITULAR (cambiar aquí y volver a ejecutar) =====
 NOMBRE = "Rocío Gutiérrez Benítez"
-NIF = "[NIF PENDIENTE]"          # <-- falta: poner el NIF real
+NIF = "48915606B"
 DIRECCION = "C/ Diego de Almagro, 15, local, 21002 Huelva (España)"
 EMAIL = "Rociogutierrezb@gmail.com"
 TEL = "654 76 73 32"
@@ -19,7 +19,7 @@ def pend(t): return f'<mark class="pend">{t}</mark>' if "PENDIENTE" in t else t
 NIFH = pend(NIF)
 EM = f'<a href="mailto:{EMAIL}">{EMAIL}</a>'
 
-DATOS = f'''<div class="datos"><p><strong>Titular:</strong> {NOMBRE}</p><p><strong>Nombre comercial:</strong> {COMERCIAL}</p>
+DATOS = f'''<div class="datos"><p><strong>Titular:</strong> {NOMBRE} (empresaria individual / autónoma)</p><p><strong>Nombre comercial:</strong> {COMERCIAL}</p>
 <p><strong>NIF:</strong> {NIFH}</p><p><strong>Domicilio:</strong> {DIRECCION}</p><p><strong>Correo electrónico:</strong> {EM}</p>
 <p><strong>Teléfono:</strong> <a href="tel:+34654767332">{TEL}</a></p><p><strong>Sitio web:</strong> {DOMINIO}</p></div>'''
 
