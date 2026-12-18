@@ -68,7 +68,7 @@ PRIV = f'''
 <li><strong>Contacto:</strong> nombre, teléfono y el contenido de tus mensajes cuando nos escribes por WhatsApp, por teléfono, por correo o por redes sociales. Los datos los facilitas tú.</li>
 <li><strong>Citas y atención en cabina:</strong> datos identificativos y de contacto, historial de tratamientos y, cuando es necesario para el servicio, <strong>datos relativos a tu piel y a tu salud</strong> (por ejemplo alergias, medicación, embarazo, enfermedades de la piel o resultados del diagnóstico facial). Estos datos son de categoría especial y solo los tratamos con tu consentimiento explícito.</li>
 <li><strong>Fotografías de seguimiento:</strong> imágenes de la zona tratada para valorar la evolución, y solo si lo autorizas. La publicación de fotos de resultados en la web o en redes requiere un permiso específico y puedes retirarlo.</li>
-<li><strong>Navegación:</strong> la web no tiene formularios ni registro. Al visitarla, los servidores que la alojan y los servicios de terceros que cargas (tipografías, mapa) pueden recibir tu dirección IP y datos técnicos del navegador. Más detalle en la <a href="politica-de-cookies.html">Política de cookies</a>.</li>
+<li><strong>Navegación:</strong> la web no tiene formularios ni registro. Al visitarla, los servidores que la alojan y, si lo aceptas, el mapa de Google pueden recibir tu dirección IP y datos técnicos del navegador. Más detalle en la <a href="politica-de-cookies.html">Política de cookies</a>.</li>
 </ul>
 
 <h2>3. Para qué los usamos y con qué base legal</h2>
@@ -94,7 +94,7 @@ PRIV = f'''
 <p>No vendemos tus datos. Pueden acceder a ellos, solo para prestarnos el servicio, estos proveedores:</p>
 <ul>
 <li><strong>WhatsApp (Meta Platforms Ireland Ltd.)</strong>, cuando nos escribes por esa aplicación.</li>
-<li><strong>Google</strong>, si aceptas cargar el mapa, y por la carga de tipografías de la web.</li>
+<li><strong>Google</strong>, solo si aceptas cargar el mapa.</li>
 <li><strong>GitHub (Microsoft)</strong>, como alojamiento técnico de la web.</li>
 <li>Asesoría o gestoría y otros profesionales que nos presten servicios, bajo contrato de encargo de tratamiento.</li>
 <li>Administraciones y autoridades, cuando la ley lo exija.</li>
@@ -137,7 +137,7 @@ COOK = f'''
 </tbody></table></div>
 
 <h3>Tipografías</h3>
-<p>Para mostrar el tipo de letra de la web se solicitan los archivos de fuentes a los servidores de Google Fonts, que reciben tu dirección IP y los datos técnicos de la petición. No instalan cookies en tu dispositivo. Esta web no usa cookies de analítica, publicidad ni seguimiento.</p>
+<p>Las tipografías de la web están alojadas en nuestro propio servidor, por lo que no se envía ningún dato a Google ni a otros terceros para mostrarlas. Esta web no usa cookies de analítica, publicidad ni seguimiento.</p>
 
 <h2>3. Cómo cambiar o retirar tu elección</h2>
 <p>La primera vez que entras te mostramos un aviso con los botones «Rechazar», «Aceptar todo» y «Configurar». Puedes cambiar tu decisión cuando quieras:</p>

@@ -138,9 +138,9 @@ def head(title, desc, prefix="", slug=""):
 <meta name="twitter:image" content="https://centrodeesteticaavanzadasaori.com/assets/og-saori.jpg">
 <link rel="apple-touch-icon" href="{prefix}assets/lotus-saori.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="{prefix}assets/fonts/montserrat-normal-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{prefix}assets/fonts/cormorant-garamond-normal-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{prefix}fonts.css?v=1">
 <link rel="stylesheet" href="{prefix}styles.css">
 <link rel="stylesheet" href="{prefix}site.css">
 <link rel="stylesheet" href="{prefix}extra.css">
