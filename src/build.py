@@ -10,7 +10,7 @@ from results import results_section
 # ===== INTERRUPTOR DE GOOGLE =====
 # False = la web NO sale en Google (noindex + robots.txt bloqueando).
 # True  = la web se abre a Google (sin noindex, robots.txt permite y sitemap.xml).
-INDEXAR = False
+INDEXAR = True
 SITE = "https://centrodeesteticaavanzadasaori.com/"
 ROBOTS_META = "" if INDEXAR else '<meta name="robots" content="noindex, nofollow">' + chr(10)
 
