@@ -92,7 +92,7 @@ h3{font-size:1.5rem}
 .card{position:relative}
 .card>img{display:block}
 .card-b{padding:20px 22px 24px}
-.tag{font-size:.66rem;text-transform:uppercase;letter-spacing:.16em;color:var(--teal);font-weight:700}
+.tag{font-size:.66rem;text-transform:uppercase;letter-spacing:.16em;color:#0b766f;font-weight:700}
 .card h3{margin:6px 0 8px}
 .card p{font-size:.86rem;color:var(--muted)}
 .more{display:inline-block;margin-top:10px;color:var(--violet);font-weight:600;font-size:.85rem}

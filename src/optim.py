@@ -43,3 +43,18 @@ print(f"páginas: {cambios} · imágenes pasadas a webp: {len(usados)} · {ahorr
 c = open("styles.css", encoding="utf-8").read()
 if "img{width:auto;height:auto}" not in c:
     c = "img{width:auto;height:auto}\n" + c; open("styles.css", "w", encoding="utf-8", newline="\n").write(c); print("css: img{width:auto;height:auto}")
+
+# vídeos diferidos (vid.js los carga al acercarse a la pantalla) y antes/después en webp
+import time as _t
+_v = str(int(_t.time()))
+for f in sorted(glob.glob("*.html")):
+    h = open(f, encoding="utf-8").read(); o = h
+    def _vid(m):
+        t = m.group(0)
+        if "data-src" in t: return t
+        return re.sub(r'\ssrc="([^"]+)"', r' data-src="\1"', t, 1).replace(" autoplay", "").replace('preload="metadata"', 'preload="none"')
+    h = re.sub(r"<video\b[^>]*>", _vid, h)
+    h = re.sub(r"assets/([a-z0-9]+)-(antes|despues)\.jpg\?v=3", r"assets/\1-\2.webp?v=3", h)
+    if "<video" in h and "vid.js" not in h:
+        h = h.replace('<script src="wa.js', f'<script src="vid.js?v={_v}"></script>\n<script src="wa.js', 1)
+    if h != o: open(f, "w", encoding="utf-8", newline="\n").write(h)

@@ -146,21 +146,22 @@
       const run = t => { const p = Math.min((t - t0) / ms, 1), e = 1 - Math.pow(1 - p, 3); range.value = from + (v - from) * e; paint(+range.value); if (p < 1) anim = requestAnimationFrame(run); };
       anim = requestAnimationFrame(run);
     };
-    CASES.forEach(([k]) => { ['antes', 'despues'].forEach(t => { new Image().src = `assets/${k}-${t}.jpg?v=3`; }); });
+    const pre = () => CASES.forEach(([k]) => { ['antes', 'despues'].forEach(t => { new Image().src = `assets/${k}-${t}.webp?v=3`; }); });
+    if ('IntersectionObserver' in window) { const po = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { po.disconnect(); pre(); } }, { rootMargin: '800px 0px' }); po.observe(ba); } else pre();
     const loadCase = i => {
       cur = (i + CASES.length) % CASES.length;
       const [k, note] = CASES[cur], probe = new Image();
       ba.classList.add('swap');
       probe.onload = () => {
         const r = probe.naturalWidth / probe.naturalHeight;
-        ba.style.aspectRatio = Math.min(Math.max(r, 1.2), 1.6); $('#baBg').style.backgroundImage = `url(assets/${k}-despues.jpg?v=3)`;
-        $('#baAfter').src = `assets/${k}-despues.jpg?v=3`; bimg.src = `assets/${k}-antes.jpg?v=3`;
+        ba.style.aspectRatio = Math.min(Math.max(r, 1.2), 1.6); $('#baBg').style.backgroundImage = `url(assets/${k}-despues.webp?v=3)`;
+        $('#baAfter').src = `assets/${k}-despues.webp?v=3`; bimg.src = `assets/${k}-antes.webp?v=3`;
         cancelAnimationFrame(anim); range.value = 50; paint(50);
         ba.classList.remove('swap');
         if (touched) return;
         goTo(15, 500); setTimeout(() => { if (!touched) goTo(50, 700); }, 650);
       };
-      probe.src = `assets/${k}-antes.jpg?v=3`;
+      probe.src = `assets/${k}-antes.webp?v=3`;
       $('#caseNote').textContent = note; count.textContent = `${cur + 1} / ${CASES.length}`;
       $$('.case').forEach(c => { const on = +c.dataset.i === cur; c.classList.toggle('on', on); c.setAttribute('aria-selected', on); });
     };
