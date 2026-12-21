@@ -19,7 +19,7 @@ def procesar(f):
     s = open(f, encoding="utf-8").read(); o = s
     # 1) h2 genéricos de los tratamientos: añadir el nombre (texto oculto)
     if f not in LEGALES and f not in ("index.html", "404.html"):
-        n = html.unescape(re.search(r"<title>(.*?)</title>", s).group(1)).split(" en Huelva")[0].strip()
+        n = html.unescape(re.search(r'<nav class="crumbs".*?<span>(.*?)</span></nav>', s, re.S).group(1)).strip()
         def h2(m):
             cuerpo = m.group(1)
             if "data-h" in cuerpo: return m.group(0)

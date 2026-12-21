@@ -43,7 +43,7 @@ def ld_para(f, s):
         data = [NEGOCIO, {"@type": "WebSite", "@id": SITE + "#web", "url": SITE, "name": "Centro de Estética Avanzada Saori",
                           "inLanguage": "es-ES", "publisher": {"@id": SITE + "#negocio"}}]
     else:
-        nombre = html.unescape(re.sub(r"<[^>]+>", "", re.search(r"<title>(.*?)</title>", s).group(1)).split(" en Huelva")[0]).strip()
+        nombre = html.unescape(re.search(r'<nav class="crumbs".*?<span>(.*?)</span></nav>', s, re.S).group(1)).strip()  # nombre del tratamiento (no depende del <title>)
         desc = html.unescape(re.search(r'<meta name="description" content="(.*?)"', s).group(1))
         data = [{"@type": "Service", "name": nombre, "description": desc, "url": url(f), "serviceType": nombre,
                  "areaServed": {"@type": "City", "name": "Huelva"}, "provider": {"@id": SITE + "#negocio"}},

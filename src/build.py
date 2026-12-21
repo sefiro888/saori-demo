@@ -364,7 +364,7 @@ def build():
         with open(sm, "w", encoding="utf-8", newline=NL) as f:
             f.write(xml)
     else:
-        txt = "User-agent: *" + NL + "Disallow: /" + NL
+        txt = "User-agent: *" + NL + "Allow: /" + NL  # cerrar solo con noindex, nunca Disallow (ver src/LANZAMIENTO.md)
         if os.path.exists(sm):
             os.remove(sm)
     with open(robots, "w", encoding="utf-8", newline=NL) as f:
@@ -373,3 +373,7 @@ def build():
 
 if __name__ == "__main__":
     build()
+    # POSTPROCESO: lo que se añadió después sobre las páginas generadas
+    import subprocess, sys
+    for paso in ("legal.py", "headings.py", "guias.py", "optim.py", "seo.py"):
+        subprocess.run([sys.executable, os.path.join(ROOT, "src", paso)], check=True)
