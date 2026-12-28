@@ -48,7 +48,7 @@ SERVICES = [
   packs=dict(eyebrow="HIFU 25D 360° · Sesiones por zonas", title="Precios", accent="por zonas",
    text="Puedes empezar por una zona concreta, tratar todo el rostro o trabajar el cuerpo. En tu diagnóstico te decimos qué necesitas.",
    items=[("Rostro", "Tercio superior", "Frente y ojos", "140 €"),
-          ("Rostro", "Tercio inferior", "Mejillas, surco nasogeniano y mentón", "150 €"),
+          ("Rostro", "Tercio inferior", "Mejillas y surco nasogeniano", "150 €"),
           ("Rostro", "Mentón", "Zona mentoniana", "65 €"),
           ("Cuello", "Cuello", "Reafirmación del cuello", "75 €"),
           ("Escote", "Escote", "Reafirmación del escote", "90 €"),
